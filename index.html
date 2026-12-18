@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#13294b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="QLVH">
+<title>QLVH Tòa nhà</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css?v=10">
+</head>
+<body>
+<div id="mang" class="mang an">Mất sóng. Phiếu vẫn lưu trên máy và tự gửi khi có sóng.</div>
+<main id="app"><div class="tai">Đang mở app…</div></main>
+<nav id="tabs" class="tabs an">
+  <a href="#/nhatky" data-tab="nhatky"><i>📋</i><span>Nhật ký</span></a>
+  <a href="#/dinhky" data-tab="dinhky"><i>🗓️</i><span>Định kỳ</span></a>
+  <a href="#/quet" data-tab="quet" class="quet"><i><svg class="qr" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h2v2h-2v-2zm4 0h4v2h-2v2h-2v-4zm-4 4h2v2h2v2h-4v-4zm6 2h2v2h-2v-2zm-2-2h2v2h-2v-2z"/><path d="M6 6h2v2H6zM16 6h2v2h-2zM6 16h2v2H6z"/></svg></i><span>Quét QR</span></a>
+  <a href="#/suco" data-tab="suco"><i>⚠️</i><span>Sự cố</span></a>
+</nav>
+<div id="toast" class="toast an"></div>
+<script src="config.js?v=10"></script>
+<script src="db.js?v=10"></script>
+<script src="app.js?v=10"></script>
+</body>
+</html>

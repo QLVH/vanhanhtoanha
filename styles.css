@@ -1,0 +1,88 @@
+:root{--xanh:#13294b;--xanh2:#e6ebf3;--camnut:#f26b1d;--do:#c62828;--do2:#fdecea;--cam:#b45309;--cam2:#fff4e0;--la:#1b7f3b;--la2:#e6f4ea;--xam:#5f6b76;--nen:#f4f6f8;--vien:#dde3e8}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--nen);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1d252c}
+main{padding:0 0 calc(84px + env(safe-area-inset-bottom));min-height:100vh}
+.an{display:none!important}
+.tai{padding:60px 20px;text-align:center;color:var(--xam)}
+.mang{position:sticky;top:0;z-index:20;background:#333;color:#fff;font-size:13px;padding:6px 12px;text-align:center}
+header.dau{background:var(--xanh);color:#fff;padding:calc(12px + env(safe-area-inset-top)) 16px 14px;display:flex;align-items:center;gap:10px}
+header.dau h1{font-size:18px;margin:0;flex:1}
+header.dau small{display:block;font-weight:400;opacity:.85;font-size:13px}
+header.dau button,header.dau a{background:none;border:0;color:#fff;font-size:22px;padding:4px 6px;text-decoration:none}
+.khoi{padding:12px 14px}
+.the{background:#fff;border:1px solid var(--vien);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.the h3{margin:0 0 4px;font-size:16px}
+.mo{color:var(--xam);font-size:14px}
+.hang{display:flex;align-items:center;gap:10px}
+.hang>.gian{flex:1;min-width:0}
+.nhan{display:inline-block;font-size:12px;padding:2px 8px;border-radius:99px;background:var(--xanh2);color:var(--xanh);white-space:nowrap}
+.nhan.do{background:var(--do2);color:var(--do)}.nhan.cam{background:var(--cam2);color:var(--cam)}.nhan.la{background:var(--la2);color:var(--la)}.nhan.xam{background:#eceff1;color:var(--xam)}
+.ca{background:linear-gradient(135deg,#13294b,#1f4e8c);color:#fff;border:0}
+.ca .mo{color:#dce9f7}
+.ca .so{font-size:30px;font-weight:700}
+.thanh{height:8px;background:rgba(255,255,255,.25);border-radius:9px;overflow:hidden;margin:8px 0 4px}
+.thanh b{display:block;height:100%;background:#7ee2a8}
+button,.nut{font:inherit;border-radius:10px;border:1px solid var(--vien);background:#fff;padding:12px 14px;color:#1d252c;cursor:pointer;text-decoration:none;display:inline-block;text-align:center}
+.nut.chinh,button.chinh{background:var(--camnut);border-color:var(--camnut);color:#fff;font-weight:600}
+button.do{background:var(--do);border-color:var(--do);color:#fff}
+button.la{background:var(--la);border-color:var(--la);color:#fff}
+.rong{width:100%;display:block}
+button:disabled{opacity:.5}
+label{display:block;font-size:14px;color:var(--xam);margin:12px 0 4px}
+input,select,textarea{font:inherit;width:100%;padding:11px 12px;border:1px solid var(--vien);border-radius:10px;background:#fff}
+textarea{min-height:80px}
+.hai{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.chon{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+.chon button.bat.la{outline:3px solid #9fd8b2}.chon button.bat.do{outline:3px solid #f2a9a3}
+.chon button:not(.bat){background:#fff;color:#1d252c;border-color:var(--vien)}
+.anh{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.o-anh{aspect-ratio:1;border:2px dashed var(--vien);border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:12px;color:var(--xam);text-align:center;padding:4px;position:relative;overflow:hidden;background:#fff}
+.o-anh img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.o-anh.co{border-style:solid;border-color:var(--la)}
+.o-anh input{position:absolute;inset:0;opacity:0}
+.tabs{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--vien);display:grid;grid-template-columns:repeat(4,1fr);padding-bottom:env(safe-area-inset-bottom);z-index:10}
+.tabs a{display:flex;flex-direction:column;align-items:center;padding:8px 0 6px;color:var(--xam);text-decoration:none;font-size:12px}
+.tabs a{min-width:0}
+.tabs a i{font-style:normal;font-size:22px;line-height:28px;height:28px;display:flex;align-items:center;justify-content:center}
+.tabs a span{margin-top:2px}
+.tabs a.bat{color:var(--camnut);font-weight:600}
+
+.toast{position:fixed;left:16px;right:16px;bottom:96px;background:#222;color:#fff;padding:12px 14px;border-radius:10px;z-index:30;text-align:center}
+.vung-quet{background:#000;border-radius:12px;overflow:hidden;position:relative;aspect-ratio:1}
+.vung-quet video{width:100%;height:100%;object-fit:cover}
+.khung{position:absolute;inset:18%;border:3px solid #fff;border-radius:14px;box-shadow:0 0 0 999px rgba(0,0,0,.35)}
+.loc{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
+.loc button{padding:6px 12px;border-radius:99px;font-size:14px;white-space:nowrap}
+.loc button.bat{background:var(--xanh);color:#fff;border-color:var(--xanh)}
+.dong{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid #eef1f4;font-size:14px}
+.dong:last-child{border:0}
+.trong{text-align:center;color:var(--xam);padding:24px 8px}
+.dangnhap{max-width:420px;margin:0 auto;padding:calc(48px + env(safe-area-inset-top)) 22px}
+.dangnhap h1{color:var(--xanh);margin:0 0 4px}
+.lichsu{border-left:2px solid var(--vien);margin-left:6px;padding-left:12px}
+.lichsu div{margin-bottom:8px;font-size:14px}
+.nho{font-size:13px}
+body.chi-xem .tabs a.quet{visibility:hidden}
+
+/* gọn cho vừa 1 màn hình điện thoại */
+header.dau{padding:calc(8px + env(safe-area-inset-top)) 14px 8px}
+header.dau h1{font-size:17px;line-height:1.2}
+header.dau small{font-size:12px}
+.khoi{padding:8px 12px}
+.the{padding:10px 12px;margin-bottom:8px}
+.ca .so{font-size:24px;line-height:1.1}
+.ca .mo{font-size:13px}
+.thanh{height:6px;margin:6px 0 0}
+.nut-chinh{margin-bottom:8px}
+.nut-chinh .nut{padding:9px 8px;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:6px}
+svg.qr{width:1.15em;height:1.15em;flex:none}
+.loc{margin-bottom:6px}
+.loc button{padding:5px 12px}
+.bo-loc{margin-bottom:4px}
+.bo-loc input,.bo-loc select{padding:7px 8px;font-size:14px}
+.tieu-de-ds{margin:4px 2px 6px;font-size:15px}
+.trong{padding:14px 8px}
+.tabs a{padding:6px 0 4px;font-size:12px}
+.tabs a i{font-size:20px;height:24px;line-height:24px}
+.tabs a i svg.qr{width:22px;height:22px}
+main{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
