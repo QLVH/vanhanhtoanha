@@ -159,3 +159,8 @@ header.dau a.cong-noi,.cong-noi{display:inline-flex;align-items:center;justify-c
 .tabs a.quet{color:var(--xanh);font-weight:800}
 .tabs a.quet i svg.qr{width:26px;height:26px}
 .tabs a.quet.bat{color:var(--camnut)}
+/* ô thời tiết trên header Nhật ký */
+header.dau h1{min-width:0}
+.thoi-tiet{display:flex;flex-direction:column;align-items:flex-end;line-height:1.25;font-size:12px;white-space:nowrap;padding:3px 8px;border-radius:10px;background:rgba(255,255,255,.1);flex-shrink:0}
+.thoi-tiet b{font-size:14px;font-weight:700}
+.thoi-tiet .noi{opacity:.85;max-width:120px;overflow:hidden;text-overflow:ellipsis}
