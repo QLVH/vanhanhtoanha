@@ -129,9 +129,12 @@ main{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 .hop-thoai .nut,.hop-thoai button{min-height:50px;font-size:17px;font-weight:700;border-radius:10px;display:flex;align-items:center;justify-content:center}
 .hop-thoai .nut-dong{background:#e4e9f0;border:0;color:var(--xanh)}
 .hop-thoai.bi-khoa h2{color:#c62828}
-.loc .nut-cong{min-width:44px;font-size:20px;font-weight:700;line-height:1;color:var(--xanh)}
+.trang-nk .loc .nut-cong,.loc .nut-cong{min-width:56px;font-size:30px;font-weight:800;line-height:1;padding:2px 14px;background:var(--camnut);border-color:var(--camnut);color:#fff;box-shadow:0 2px 6px rgba(242,107,29,.45)}
 .hop-thoai.ghi-chu{text-align:left}
 .hop-thoai.ghi-chu label{display:block;margin:10px 0 4px;font-weight:600}
 .hop-thoai.ghi-chu input,.hop-thoai.ghi-chu textarea{width:100%;box-sizing:border-box;font-size:17px}
 .hop-thoai.ghi-chu .hai{margin-top:14px}
-.so-viec{display:inline-block;min-width:26px;margin-left:6px;padding:1px 8px;border-radius:99px;background:#fff;color:var(--cam,#ef6c1a);font-weight:800;text-align:center}
+.so-viec{display:inline-block;min-width:26px;margin-left:6px;padding:1px 8px;border-radius:99px;background:#fff;color:var(--camnut);font-weight:800;text-align:center}
+header.dau a.cong-noi,.cong-noi{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;padding:0 0 3px;border-radius:50%;background:var(--camnut);color:#fff!important;font-size:36px;font-weight:700;line-height:1;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.35)}
+.nut-them-lich{margin:4px 0 14px;font-size:19px;font-weight:700;padding:14px}
+.nut-them-lich span{font-size:28px;font-weight:800;vertical-align:-3px;margin-right:6px}
