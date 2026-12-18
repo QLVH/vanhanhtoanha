@@ -142,3 +142,9 @@ header.dau a.cong-noi,.cong-noi{display:inline-flex;align-items:center;justify-c
 .goi-y-ds button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--vien);border-radius:0;background:#fff;padding:12px 14px;font-size:17px;color:#1d252c}
 .goi-y-ds button:last-child{border-bottom:0}
 .goi-y-ds button:active{background:var(--xanh2)}
+.kieu-nk{margin:0 0 6px}
+.kieu-nk button{font-size:18px;font-weight:700;padding:12px 6px}
+.kieu-nk button.bat{background:var(--xanh);color:#fff;border-color:var(--xanh)}
+.tinh-trang button{font-size:18px;font-weight:700;padding:14px 6px}
+.tinh-trang button.la.bat{background:var(--la);border-color:var(--la);color:#fff}
+.tinh-trang button.do.bat{background:var(--do);border-color:var(--do);color:#fff}
