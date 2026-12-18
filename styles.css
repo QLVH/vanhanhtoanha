@@ -213,3 +213,16 @@ header.dau h1{min-width:0}
 .thoi-tiet b{font-size:14px;font-weight:700}
 .thoi-tiet .noi{opacity:.85;max-width:120px;overflow:hidden;text-overflow:ellipsis}
 .dang-cap-nhat{font-size:12px;font-weight:400;color:var(--xam)}
+/* Sức khỏe hệ thống */
+.sk-cs{padding:10px 0;border-top:1px solid var(--vien);cursor:pointer}.sk-cs:first-child{border-top:0;padding-top:2px}
+.sk-ten{font-weight:600;font-size:15px}.sk-mo{color:var(--xam);font-weight:400}
+.sk-tt{display:inline-flex;align-items:center;font-size:12px;padding:2px 8px;border-radius:99px;white-space:nowrap;background:#eceff1;color:var(--xam)}
+.sk-tt.tot{background:var(--la2);color:var(--la)}.sk-tt.chuY{background:var(--cam2);color:var(--cam)}.sk-tt.xau{background:var(--do2);color:var(--do)}
+.sk-pt{font-size:13px;min-width:44px;text-align:right}
+.sk-thanh{display:block;width:100%;height:20px}
+.sk-duong,.sk-cot{display:block;width:100%;height:auto;margin-top:4px}
+.sk-duong text,.sk-cot text{font:11px system-ui,sans-serif;fill:var(--xam)}
+.sk-duong .sk-gt,.sk-cot .sk-gt{fill:#1d252c;font-weight:600}
+.sk-diem{fill:#257de0;stroke:#fff;stroke-width:2}
+.sk-cham{fill:transparent;cursor:pointer}
+.sk-ct{cursor:default}
