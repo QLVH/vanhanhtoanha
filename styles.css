@@ -148,3 +148,8 @@ header.dau a.cong-noi,.cong-noi{display:inline-flex;align-items:center;justify-c
 .tinh-trang button{font-size:18px;font-weight:700;padding:14px 6px}
 .tinh-trang button.la.bat{background:var(--la);border-color:var(--la);color:#fff}
 .tinh-trang button.do.bat{background:var(--do);border-color:var(--do);color:#fff}
+
+/* nút Nhật ký luôn navy; Việc hôm nay chỉ cam khi còn việc */
+.nut-chinh .nut-nk{background:var(--xanh);border-color:var(--xanh);color:#fff;font-weight:600}
+#nutViecHomNay:not(.chinh){color:var(--xam)}
+#nutViecHomNay:not(.chinh) .so-viec{background:#eceff1;color:var(--xam)}
