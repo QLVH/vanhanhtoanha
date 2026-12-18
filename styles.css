@@ -128,3 +128,4 @@ main{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 .hop-thoai .hai{gap:10px}
 .hop-thoai .nut,.hop-thoai button{min-height:50px;font-size:17px;font-weight:700;border-radius:10px;display:flex;align-items:center;justify-content:center}
 .hop-thoai .nut-dong{background:#e4e9f0;border:0;color:var(--xanh)}
+.hop-thoai.bi-khoa h2{color:#c62828}
