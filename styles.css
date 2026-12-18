@@ -153,3 +153,9 @@ header.dau a.cong-noi,.cong-noi{display:inline-flex;align-items:center;justify-c
 .nut-chinh .nut-nk{background:var(--xanh);border-color:var(--xanh);color:#fff;font-weight:600}
 #nutViecHomNay:not(.chinh){color:var(--xam)}
 #nutViecHomNay:not(.chinh) .so-viec{background:#eceff1;color:var(--xam)}
+/* tab dưới: chữ đậm; Quét QR đậm nhất, chưa tô màu nền */
+.tabs a{font-weight:700;color:#3d4852;font-size:13px}
+.tabs a.bat{font-weight:800}
+.tabs a.quet{color:var(--xanh);font-weight:800}
+.tabs a.quet i svg.qr{width:26px;height:26px}
+.tabs a.quet.bat{color:var(--camnut)}
