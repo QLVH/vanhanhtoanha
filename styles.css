@@ -100,3 +100,14 @@ main{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 /* gợi ý dưới nhãn, dấu * bắt buộc */
 .goi-y{font-size:14px;color:#555;margin:-2px 0 6px}
 .sao{color:#d32f2f}
+
+/* trang Nhật ký: chữ to hơn cho dễ đọc */
+.trang-nk{font-size:18px}
+.trang-nk .the b{font-size:19px}
+.trang-nk .mo{font-size:16px}
+.trang-nk .nho{font-size:15px}
+.trang-nk .trong{font-size:18px}
+.trang-nk .tieu-de-ds{font-size:20px}
+.trang-nk .loc button,.trang-nk .bo-loc button{font-size:17px}
+.trang-nk .bo-loc input,.trang-nk .bo-loc select{font-size:18px}
+.trang-nk .nhan{font-size:15px}
