@@ -220,7 +220,7 @@ header.dau h1{min-width:0}
 .sk-tt.tot{background:var(--la2);color:var(--la)}.sk-tt.chuY{background:var(--cam2);color:var(--cam)}.sk-tt.xau{background:var(--do2);color:var(--do)}
 .sk-pt{font-size:13px;min-width:44px;text-align:right}
 .sk-thanh{display:block;width:100%;height:20px}
-.sk-duong,.sk-cot{display:block;width:100%;height:auto;margin-top:4px}
+.sk-duong,.sk-cot{display:block;width:100%;max-width:520px;height:auto;margin-top:4px}
 .sk-duong text,.sk-cot text{font:11px system-ui,sans-serif;fill:var(--xam)}
 .sk-duong .sk-gt,.sk-cot .sk-gt{fill:#1d252c;font-weight:600}
 .sk-diem{fill:#257de0;stroke:#fff;stroke-width:2}
