@@ -111,3 +111,9 @@ main{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 .trang-nk .loc button,.trang-nk .bo-loc button{font-size:17px}
 .trang-nk .bo-loc input,.trang-nk .bo-loc select{font-size:18px}
 .trang-nk .nhan{font-size:15px}
+
+/* đếm ngược ngày việc định kỳ */
+.dem{display:inline-block;margin-top:6px;padding:3px 10px;border-radius:99px;font-size:15px;font-weight:700}
+.dem-xanh{background:#e3f4e8;color:#1b7a3a}
+.dem-cam{background:#fff0e3;color:#c4510b}
+.dem-do{background:#fde4e4;color:#c62828}
