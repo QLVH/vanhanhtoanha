@@ -138,3 +138,7 @@ main{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 header.dau a.cong-noi,.cong-noi{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;padding:0 0 3px;border-radius:50%;background:var(--camnut);color:#fff!important;font-size:36px;font-weight:700;line-height:1;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.35)}
 .nut-them-lich{margin:4px 0 14px;font-size:19px;font-weight:700;padding:14px}
 .nut-them-lich span{font-size:28px;font-weight:800;vertical-align:-3px;margin-right:6px}
+.goi-y-ds{margin:-4px 0 8px;background:#fff;border:1px solid var(--vien);border-radius:12px;box-shadow:0 6px 16px rgba(0,0,0,.12);overflow:hidden}
+.goi-y-ds button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--vien);border-radius:0;background:#fff;padding:12px 14px;font-size:17px;color:#1d252c}
+.goi-y-ds button:last-child{border-bottom:0}
+.goi-y-ds button:active{background:var(--xanh2)}
