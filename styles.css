@@ -90,3 +90,9 @@ main{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 /* nút đèn flash trên màn quét QR */
 .nut-den{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);display:flex;align-items:center;gap:6px;padding:10px 18px;border-radius:99px;border:0;background:rgba(0,0,0,.6);color:#fff;font-size:16px;font-weight:600;z-index:2}
 .nut-den.bat{background:#ffd400;color:#13294b}
+
+/* chọn giờ bằng nút to */
+.chon-gio{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:8px;align-items:center}
+.chon-gio button{padding:12px 4px;font-size:16px;font-weight:600;border-radius:10px;min-height:52px}
+.chon-gio input{text-align:center;font-size:22px;font-weight:700;padding:10px 4px;min-height:52px}
+.chon-gio .bay-gio{grid-column:1/-1;min-height:44px;padding:8px}
