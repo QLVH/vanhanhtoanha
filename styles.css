@@ -117,3 +117,14 @@ main{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 .dem-xanh{background:#e3f4e8;color:#1b7a3a}
 .dem-cam{background:#fff0e3;color:#c4510b}
 .dem-do{background:#fde4e4;color:#c62828}
+
+/* Quên thông tin đăng nhập */
+.lien-ket{color:var(--xanh);text-decoration:underline;font-size:16px}
+.man-mo{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;z-index:50;padding:20px}
+.hop-thoai{background:#fff;border-radius:16px;padding:22px 20px;max-width:380px;width:100%;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.hop-thoai h2{margin:0 0 10px;font-size:22px;color:var(--xanh)}
+.hop-thoai p{margin:0 0 10px;color:#444;font-size:16px;line-height:1.4}
+.so-hotline{font-size:30px;font-weight:800;color:var(--camnut);margin:6px 0 16px;letter-spacing:1px}
+.hop-thoai .hai{gap:10px}
+.hop-thoai .nut,.hop-thoai button{min-height:50px;font-size:17px;font-weight:700;border-radius:10px;display:flex;align-items:center;justify-content:center}
+.hop-thoai .nut-dong{background:#e4e9f0;border:0;color:var(--xanh)}
