@@ -86,3 +86,7 @@ svg.qr{width:1.15em;height:1.15em;flex:none}
 .tabs a i{font-size:20px;height:24px;line-height:24px}
 .tabs a i svg.qr{width:22px;height:22px}
 main{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+
+/* nút đèn flash trên màn quét QR */
+.nut-den{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);display:flex;align-items:center;gap:6px;padding:10px 18px;border-radius:99px;border:0;background:rgba(0,0,0,.6);color:#fff;font-size:16px;font-weight:600;z-index:2}
+.nut-den.bat{background:#ffd400;color:#13294b}
