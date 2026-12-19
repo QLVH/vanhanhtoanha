@@ -18,7 +18,7 @@ header.dau button,header.dau a{background:none;border:0;color:#fff;font-size:22p
 .nhan{display:inline-block;font-size:12px;padding:2px 8px;border-radius:99px;background:var(--xanh2);color:var(--xanh);white-space:nowrap}
 .nhan.do{background:var(--do2);color:var(--do)}.nhan.cam{background:var(--cam2);color:var(--cam)}.nhan.la{background:var(--la2);color:var(--la)}.nhan.xam{background:#eceff1;color:var(--xam)}
 .ca{background:linear-gradient(135deg,#13294b,#1f4e8c);color:#fff;border:0}
-.ca .mo{color:#dce9f7}
+.ca .mo{color:#dce9f7}.the.ca{min-height:92px}
 .ca .so{font-size:30px;font-weight:700}
 .thanh{height:8px;background:rgba(255,255,255,.25);border-radius:9px;overflow:hidden;margin:8px 0 4px}
 .thanh b{display:block;height:100%;background:#7ee2a8}
