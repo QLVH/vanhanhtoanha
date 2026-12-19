@@ -226,3 +226,5 @@ header.dau h1{min-width:0}
 .sk-diem{fill:#257de0;stroke:#fff;stroke-width:2}
 .sk-cham{fill:transparent;cursor:pointer}
 .sk-ct{cursor:default}
+.sk-dong{padding:5px 0;border-top:1px dashed var(--vien)}.sk-da .sk-dong[data-mo]{cursor:pointer}
+.sk-ds{padding-left:10px}.sk-on,.sk-off{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:#0aac23}.sk-off{background:#c4ccd3}
