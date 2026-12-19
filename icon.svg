@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<rect width="512" height="512" fill="#13294b"/>
+<rect x="132" y="104" width="150" height="296" rx="10" fill="#ffffff"/>
+<rect x="282" y="206" width="70" height="194" rx="8" fill="#dbe4f1"/>
+<rect x="146" y="136" width="24" height="24" rx="4" fill="#13294b"/><rect x="186" y="136" width="24" height="24" rx="4" fill="#13294b"/><rect x="226" y="136" width="24" height="24" rx="4" fill="#13294b"/><rect x="146" y="186" width="24" height="24" rx="4" fill="#13294b"/><rect x="186" y="186" width="24" height="24" rx="4" fill="#13294b"/><rect x="226" y="186" width="24" height="24" rx="4" fill="#13294b"/><rect x="146" y="236" width="24" height="24" rx="4" fill="#13294b"/><rect x="186" y="236" width="24" height="24" rx="4" fill="#13294b"/><rect x="226" y="236" width="24" height="24" rx="4" fill="#13294b"/><rect x="146" y="286" width="24" height="24" rx="4" fill="#13294b"/><rect x="186" y="286" width="24" height="24" rx="4" fill="#13294b"/><rect x="226" y="286" width="24" height="24" rx="4" fill="#13294b"/><rect x="146" y="336" width="24" height="24" rx="4" fill="#13294b"/><rect x="186" y="336" width="24" height="24" rx="4" fill="#13294b"/><rect x="226" y="336" width="24" height="24" rx="4" fill="#13294b"/>
+<rect x="296" y="222" width="22" height="22" rx="4" fill="#13294b"/><rect x="296" y="268" width="22" height="22" rx="4" fill="#13294b"/>
+<rect x="92" y="396" width="330" height="12" rx="6" fill="#ffffff"/>
+<polygon points="409.3,334.4 430.5,336.6 430.5,367.4 409.3,369.6 405.0,380.1 418.4,396.6 396.6,418.4 380.1,405.0 369.6,409.3 367.4,430.5 336.6,430.5 334.4,409.3 323.9,405.0 307.4,418.4 285.6,396.6 299.0,380.1 294.7,369.6 273.5,367.4 273.5,336.6 294.7,334.4 299.0,323.9 285.6,307.4 307.4,285.6 323.9,299.0 334.4,294.7 336.6,273.5 367.4,273.5 369.6,294.7 380.1,299.0 396.6,285.6 418.4,307.4 405.0,323.9" fill="#f26b1d" stroke="#13294b" stroke-width="10" stroke-linejoin="round"/>
+<circle cx="352" cy="352" r="26" fill="#13294b"/>
+</svg>

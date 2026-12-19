@@ -1,26 +1,30 @@
 {
-  "name": "QLVH",
-  "short_name": "QLVH",
+  "name": "Quản Lý Kỹ Thuật Tòa Nhà",
+  "short_name": "QL Kỹ Thuật",
+  "description": "Quản lý vận hành kỹ thuật tòa nhà: nhật ký, định kỳ, sự cố, kho vật tư, lịch trực",
+  "id": "./index.html",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f4f6f8",
+  "orientation": "portrait",
+  "lang": "vi",
+  "background_color": "#13294b",
   "theme_color": "#13294b",
   "icons": [
     {
-      "src": "icon-v2-192.png",
+      "src": "icon-v3-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-v2-512.png",
+      "src": "icon-v3-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-v2-512.png",
+      "src": "icon-v3-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
