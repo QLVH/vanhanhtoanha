@@ -228,3 +228,20 @@ header.dau h1{min-width:0}
 .sk-ct{cursor:default}
 .sk-dong{padding:5px 0;border-top:1px dashed var(--vien)}.sk-da .sk-dong[data-mo]{cursor:pointer}
 .sk-ds{padding-left:10px}.sk-on,.sk-off{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:#0aac23}.sk-off{background:#c4ccd3}
+
+/* Kho 2 cấp (v63) */
+.canh-bao{display:block;background:var(--cam2);border-color:var(--cam);color:#1d252c;text-decoration:none;margin-bottom:8px}
+.nut-nho{margin-top:6px;padding:3px 10px;font-size:13px;border-radius:99px;background:#fff;border:1px solid var(--vien);color:var(--xanh)}
+.dong-vt{display:flex;justify-content:space-between;gap:8px;padding:3px 0;border-bottom:1px dashed var(--vien);font-size:15px}
+.dong-vt:last-child{border-bottom:0}
+.nut-xoa{border:0;background:transparent;color:var(--do);font-size:20px;padding:4px 8px}
+.bang-cuon{overflow-x:auto;margin-top:8px}
+.bang-xem{border-collapse:collapse;width:100%;font-size:14px;background:#fff}
+.bang-xem th,.bang-xem td{border:1px solid var(--vien);padding:5px 6px;text-align:left;vertical-align:top}
+.bang-xem tr.sai td{background:var(--do2)}
+.tem-qr{max-width:340px;width:100%}
+.tem{display:flex;gap:12px;align-items:center;border:2px dashed var(--vien);border-radius:10px;padding:10px;background:#fff}
+.tem-ma{width:120px;flex:0 0 120px}.tem-ma svg{width:100%;height:auto;display:block}
+.tem-chu{font-size:15px;line-height:1.3;color:#1d252c}.tem-chu b{font-size:17px;display:block}
+.tem-vt{margin-top:2px;font-weight:700}
+@media print{body>*:not(.vung-in){display:none!important}.vung-in{position:static!important;background:#fff!important;padding:0!important;display:block!important}.vung-in .ko-in{display:none!important}.vung-in .hop-thoai{box-shadow:none!important;padding:0!important}.tem{border:1px solid #000}}
