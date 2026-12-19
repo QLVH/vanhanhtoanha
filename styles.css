@@ -280,3 +280,4 @@ header.dau h1{min-width:0}
 .tuan-o .ca-o{min-width:28px;text-align:center;border-radius:6px;padding:2px 4px;font-weight:700}
 
 .ca-SpC{background:linear-gradient(90deg,#cfe3ff 50%,#ffe0bf 50%)}.ca-CpD{background:linear-gradient(90deg,#ffe0bf 50%,#b9b0dc 50%)}.ca-DpS{background:linear-gradient(90deg,#b9b0dc 50%,#cfe3ff 50%)}.ca-SpD{background:linear-gradient(90deg,#cfe3ff 50%,#b9b0dc 50%)}
+.tb-moi{display:flex;align-items:center;gap:8px;background:#fff4e0;border-color:#f3d19e;text-decoration:none;color:#1d252c}.tb-moi span:nth-child(2){flex:1;font-size:14px;line-height:1.35}.tb-xem{color:#b45309;font-weight:700;white-space:nowrap}
