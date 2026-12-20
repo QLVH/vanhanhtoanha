@@ -300,3 +300,26 @@ body:has(#caiAppHop) .cai-app-bang{display:none}
 .tab-deu button{flex:1 1 0;min-width:0;padding:6px 4px;text-align:center;overflow:hidden;text-overflow:ellipsis}
 @media (max-width:400px){.tab-deu button{font-size:13px;padding:6px 2px}}
 @media (max-width:340px){.tab-deu{gap:3px}.tab-deu button{font-size:12px;padding:6px 1px}}
+/* v83: QR tổng — in hàng loạt tem QR ra A4 */
+.qr-in-thanh{position:sticky;bottom:calc(64px + env(safe-area-inset-bottom));padding:8px 12px;background:linear-gradient(transparent,var(--nen,#f3f5f7) 30%)}
+.qr-dong .gian b{display:block;overflow:hidden;text-overflow:ellipsis}
+.qr-a4{display:none}
+@media print{
+  @page{size:A4;margin:10mm}
+  .qr-a4{display:grid!important;gap:0;width:190mm}
+  .qr-c4{grid-template-columns:repeat(4,1fr)}.qr-c3{grid-template-columns:repeat(3,1fr)}.qr-c2{grid-template-columns:repeat(2,1fr)}
+  .qr-o{border:1px dashed #888;padding:2mm;display:flex;gap:2mm;align-items:center;break-inside:avoid;page-break-inside:avoid;color:#000;overflow:hidden}
+  .qr-c4 .qr-o{flex-direction:column;height:34mm;text-align:center;justify-content:center}
+  .qr-c3 .qr-o{height:38mm}.qr-c2 .qr-o{height:68mm}
+  .qr-hinh{flex:0 0 auto}.qr-hinh svg{display:block;width:100%;height:100%}
+  .qr-c4 .qr-hinh{width:22mm;height:22mm}.qr-c3 .qr-hinh{width:32mm;height:32mm}.qr-c2 .qr-hinh{width:60mm;height:60mm}
+  .qr-chu{min-width:0;font-size:9pt;line-height:1.25}.qr-chu b{display:block;font-size:10pt;overflow-wrap:anywhere}.qr-chu span{display:block;overflow-wrap:anywhere}
+  .qr-c4 .qr-chu{font-size:7pt}.qr-c4 .qr-chu b{font-size:8pt;max-height:2.5em;overflow:hidden}
+  .qr-c2 .qr-chu{font-size:12pt}.qr-c2 .qr-chu b{font-size:14pt}
+  .qr-phu{color:#333}
+}
+/* v83: nút ✏️ Sửa bảng tháng */
+.lt-giua{display:flex;align-items:center;gap:10px}
+.lt-thang button.lt-but{font-size:14px;padding:5px 12px;border-radius:99px;font-weight:600}
+.lt-thang button.lt-but.bat{background:var(--camnut);border-color:var(--camnut);color:#fff}
+.lt-cuon.dang-sua{outline:2px solid var(--camnut);outline-offset:-2px;border-radius:6px}
