@@ -323,3 +323,11 @@ body:has(#caiAppHop) .cai-app-bang{display:none}
 .lt-thang button.lt-but{font-size:14px;padding:5px 12px;border-radius:99px;font-weight:600}
 .lt-thang button.lt-but.bat{background:var(--camnut);border-color:var(--camnut);color:#fff}
 .lt-cuon.dang-sua{outline:2px solid var(--camnut);outline-offset:-2px;border-radius:6px}
+/* v84: nút gạt ảnh thư viện ở màn quét QR (chỉ KST/Admin thấy) */
+.gat-tv{display:flex!important;align-items:center;gap:10px;background:#fff;border:1px solid var(--vien);border-radius:10px;padding:8px 12px;margin:0 0 10px;color:#1d252c!important;cursor:pointer}
+.gat-tv b{display:block;font-size:15px}.gat-tv .mo{display:block}
+.gat-tv input{position:absolute;opacity:0;width:1px;height:1px}
+.gat-tv i{flex:0 0 46px;height:26px;border-radius:99px;background:#c4ccd4;position:relative;transition:background .15s}
+.gat-tv i::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.3);transition:left .15s}
+.gat-tv input:checked+i{background:var(--la)}.gat-tv input:checked+i::after{left:23px}
+.gat-tv input:focus-visible+i{outline:2px solid var(--xanh);outline-offset:2px}
