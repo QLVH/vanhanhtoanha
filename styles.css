@@ -164,6 +164,9 @@ header.dau button.nut-ti{position:relative;font-size:24px;padding:2px 8px 2px 0;
 .ngan-ti h2{margin:0 0 6px;font-size:22px;color:#1d252c}
 .ti-dong{display:flex;align-items:center;gap:12px;padding:12px 4px;border:0;border-bottom:1px solid var(--vien);border-radius:0;background:#fff;color:inherit;text-decoration:none;width:100%;text-align:left}
 .ti-dong:last-child{border-bottom:0}
+.ti-nhom{margin:12px 4px 0;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--mo,#6b7280)}
+.ti-nhom+.ti-dong{border-top:0}
+.ti-dong:has(+ .ti-nhom){border-bottom:0}
 .ti-dong .gian{flex:1;min-width:0;display:flex;flex-direction:column}
 .ti-dong b{font-size:18px}
 .ti-dong .mo{font-size:15px}
