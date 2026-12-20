@@ -295,3 +295,7 @@ body:has(#caiAppHop) .cai-app-bang{display:none}
 .tien-do>i{display:block;height:100%;border-radius:6px}
 .tien-do>i.xanh{background:#16a34a}.tien-do>i.vang{background:#eab308}.tien-do>i.do{background:#dc2626}
 .chu-xanh{color:#15803d}.chu-vang{color:#a16207}.chu-do{color:#b91c1c}
+/* v80: 4 tab thiết bị đều nhau trên 1 hàng */
+.tab-deu{flex-wrap:nowrap;overflow:visible}
+.tab-deu button{flex:1 1 0;min-width:0;padding:6px 4px;text-align:center;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:340px){.tab-deu{gap:4px}.tab-deu button{font-size:13px;padding:6px 2px}}
