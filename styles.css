@@ -369,3 +369,4 @@ a.tt-nut-quet{display:block;text-align:center;font-size:19px;padding:18px 12px;m
 /* v89: thẻ cảnh báo công nợ / hợp đồng sắp hết hạn */
 .the.vien-do{border-left:5px solid var(--do)}.the.vien-cam{border-left:5px solid #f59e0b}
 .ngan-ti h2 .ti-lui{border:0;background:#eef1f5;border-radius:10px;width:36px;height:36px;font-size:24px;line-height:1;margin-right:10px;vertical-align:middle;cursor:pointer;color:#1d252c}   /* v94: quay lại Tiện ích */
+.cc-nut.cc-vao{background:#1f8a4c;border-color:#1f8a4c}.cc-nut.cc-ra{background:#c2410c;border-color:#c2410c}   /* v95: nút chấm công */
