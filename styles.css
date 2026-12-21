@@ -385,3 +385,15 @@ a.tt-nut-quet{display:block;text-align:center;font-size:19px;padding:18px 12px;m
 .do-chu{color:var(--do);border-color:#f3c1bd;background:#fff;white-space:nowrap}
 .nhac-anh{font-size:12.5px;color:#8a5a00;background:#fff8e1;border:1px solid #ffe08a;border-radius:8px;padding:6px 9px;margin:0 0 6px}
 .ghi-chu-gui{font-size:12.5px;color:var(--xam,#607d8b);text-align:center;margin:8px 4px 0}
+/* v106: chân trang màn đăng nhập (trạng thái máy chủ, tên miền, phiên bản) nằm sát đáy, không làm trang cuộn */
+main:has(> .dn-khung){padding-bottom:0;min-height:0}
+.dn-khung{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh;box-sizing:border-box}
+.dn-khung .dangnhap{width:100%;box-sizing:border-box;padding-bottom:16px}
+.dn-chan{margin-top:auto;padding:12px 16px 16px;padding-bottom:calc(16px + env(safe-area-inset-bottom));text-align:center;font-size:12px;line-height:1.7;color:#64748b}
+.dn-tt{display:flex;align-items:center;justify-content:center;gap:6px}
+.dn-cham{display:inline-block;width:8px;height:8px;border-radius:50%;background:#94a3b8;flex:none}
+.dn-cham.ok{background:#22c55e;animation:dnNhay 2s ease-in-out infinite}
+.dn-cham.loi{background:#94a3b8}
+@keyframes dnNhay{0%{box-shadow:0 0 0 0 rgba(34,197,94,.5)}70%{box-shadow:0 0 0 6px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+@media (prefers-reduced-motion:reduce){.dn-cham.ok{animation:none}}
+@media (max-height:700px){.dn-khung .dangnhap{padding-top:calc(28px + env(safe-area-inset-top))}}
