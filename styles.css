@@ -377,3 +377,9 @@ a.tt-nut-quet{display:block;text-align:center;font-size:19px;padding:18px 12px;m
 .cc-selfie video{transform:scaleX(-1)}
 .cc-tron{position:absolute;left:50%;top:45%;width:64%;aspect-ratio:3/4;transform:translate(-50%,-50%);border:3px solid #fff;border-radius:50%;box-shadow:0 0 0 999px rgba(0,0,0,.35);pointer-events:none}
 .cc-to{font-size:18px;padding:16px;margin-top:10px}
+
+/* v96: thiết bị đăng nhập */
+.tb-muc{font-size:15px;margin:14px 0 8px}
+.tb-bieu{font-size:26px;width:36px;text-align:center}
+.the.tb-nay{border-color:#9ad3a8;background:#f6fcf7}
+.do-chu{color:var(--do);border-color:#f3c1bd;background:#fff;white-space:nowrap}
