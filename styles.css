@@ -464,3 +464,7 @@ button.the-da{display:block}button.the-da.hang{display:flex}.the-da:disabled{opa
 /* v130: nút bút nhỏ trong dòng chữ, vùng chạm rộng hơn hình */
 .nut-but{display:inline-flex;align-items:center;justify-content:center;position:relative;width:32px;height:32px;min-height:0;padding:0;margin:-6px 0 -6px 4px;border:1px solid var(--vien);border-radius:8px;background:#fff;color:var(--xanh);vertical-align:middle}
 .nut-but::after{content:'';position:absolute;inset:-7px}
+/* v131: nút đổi dự án to bằng nút tiện ích */
+header.dau a[title="Đổi dự án"]{flex:none;width:48px;height:48px;margin:-4px -8px -4px 0;padding:0;display:flex;align-items:center;justify-content:center;border-radius:12px;background:rgba(255,255,255,.12)}
+header.dau a[title="Đổi dự án"]:active{background:rgba(255,255,255,.28)}
+header.dau a[title="Đổi dự án"] svg{width:30px;height:30px}
