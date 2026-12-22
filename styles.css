@@ -468,3 +468,5 @@ button.the-da{display:block}button.the-da.hang{display:flex}.the-da:disabled{opa
 header.dau a[title="Đổi dự án"]{flex:none;width:48px;height:48px;margin:-4px -8px -4px 0;padding:0;display:flex;align-items:center;justify-content:center;border-radius:12px;background:rgba(255,255,255,.12)}
 header.dau a[title="Đổi dự án"]:active{background:rgba(255,255,255,.28)}
 header.dau a[title="Đổi dự án"] svg{width:30px;height:30px}
+/* v133: ảnh đang xử lý */
+.o-anh.dang-nen::after{content:'Đang xử lý…';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.85);color:var(--xanh);font-weight:700}
