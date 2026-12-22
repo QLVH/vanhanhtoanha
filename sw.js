@@ -1,5 +1,5 @@
 // Lưu sẵn giao diện để mở app khi mất sóng. Dữ liệu gửi đi không qua đây.
-var BAN = 'qlvh-v123';
+var BAN = 'qlvh-v124';
 var TEP = ['./', 'index.html', 'styles.css', 'bieutuong.css', 'chung.js', 'app.js', 'dieukhoan.js', 'db.js', 'config.js', 'api.js', 'manifest.json', 'logo-qlvh.png', 'logo-qlvh-192.png', 'logo-qlvh-180.png', 'logo-qlvh-maskable.png', 'icon.svg', 'caiapp.js', 'vendor/jsQR.js', 'vendor/qrcode.js', 'cudan.html', 'cudan.js', 'thoitiet.js', 'sinhhoc.js', 'sinhtrac.js'];
 self.addEventListener('install', function (e) { e.waitUntil(caches.open(BAN).then(function (c) { return c.addAll(TEP); })); self.skipWaiting(); });
 self.addEventListener('activate', function (e) {
