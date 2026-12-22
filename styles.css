@@ -409,3 +409,25 @@ main:has(> .dn-khung){padding-bottom:0;min-height:0}
 /* v118: ô giờ 24 giờ và bảng chọn giờ */
 .o-gio24{cursor:pointer;font-variant-numeric:tabular-nums}.bang-gio{z-index:60}.bang-gio select{font-size:26px;font-weight:700;text-align:center;text-align-last:center;min-height:58px}
 .nhom-dk{margin-bottom:10px}.nhom-dk>summary{list-style:none;cursor:pointer;min-height:56px;font-size:17px;margin-bottom:8px}.nhom-dk>summary::-webkit-details-marker{display:none}.nhom-dk>summary::after{content:'';width:9px;height:9px;border:solid var(--xam);border-width:0 2px 2px 0;transform:rotate(45deg);margin:0 6px 4px 4px;flex:none}.nhom-dk[open]>summary::after{transform:rotate(-135deg);margin-bottom:-4px}.nhom-dk[open]>summary{background:var(--xanh2)}.so-dk{min-width:36px;padding:3px 10px;border-radius:99px;background:#eceff1;color:var(--xam);font-weight:800;text-align:center}.so-dk.cam{background:var(--cam2);color:var(--cam)}.so-dk.la{background:var(--la2);color:var(--la)}
+/* v122: biểu tượng nét (bieutuong.css), thanh dưới chỉ ở màn cấp 1, nút chính ghim đáy màn nhập liệu, đầu trang và trang nhóm của Super Admin */
+.tabs a i.bt{width:24px;height:24px;margin:0 auto}
+.tabs a.quet i.bt{width:26px;height:26px}
+.ti-icon .bt{width:26px;height:26px;color:var(--xanh)}
+.o-anh span .bt{width:26px;height:26px}
+body.trang-con main{padding-bottom:calc(20px + env(safe-area-inset-bottom))}
+body.trang-con .toast{bottom:80px}
+body.trang-con .cai-app-bang{display:none}
+.ghim{position:sticky;bottom:calc(10px + env(safe-area-inset-bottom));z-index:6;box-shadow:0 0 0 10px var(--nen)}
+header.dau-sa{position:sticky;top:0;z-index:9}
+header.dau .ngu-canh{flex:1;min-width:0;display:flex;align-items:center;gap:8px;min-height:46px;padding:6px 12px;border-radius:12px;background:rgba(255,255,255,.12);font-size:17px;font-weight:700;text-align:left}
+.ngu-canh span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ngu-canh .bt:last-child{margin-left:auto}
+header.dau .nut-nhanh{flex:none;width:46px;height:46px;padding:0;display:flex;align-items:center;justify-content:center;border-radius:12px;background:var(--camnut);font-size:22px}
+.ngu-canh-bat{color:var(--la);width:24px;height:24px}
+button.ti-dong{font:inherit;cursor:pointer}
+.ds-muc{padding:2px 12px;margin-bottom:14px}
+.ds-muc .ti-dong b,.the-da b{font-size:17px}
+.ds-muc .ti-dong .mo{font-size:14px}
+.ds-muc .ti-icon,.the-da .ti-icon{width:42px;height:42px}
+.the-da{width:100%;text-align:left}
+.the-da .gian{display:flex;flex-direction:column}
