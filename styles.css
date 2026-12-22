@@ -460,3 +460,7 @@ button.the-da{display:block}button.the-da.hang{display:flex}.the-da:disabled{opa
 .tem2-chu span{display:block;margin-top:5cqw;font-size:3.6cqw;font-weight:700}
 /* v127: biểu đồ tiêu thụ năng lượng */
 .nl-bd g path{fill:#257de0;opacity:.55}.nl-bd g.bat path{opacity:1}#nlChon{margin-top:6px}
+
+/* v130: nút bút nhỏ trong dòng chữ, vùng chạm rộng hơn hình */
+.nut-but{display:inline-flex;align-items:center;justify-content:center;position:relative;width:32px;height:32px;min-height:0;padding:0;margin:-6px 0 -6px 4px;border:1px solid var(--vien);border-radius:8px;background:#fff;color:var(--xanh);vertical-align:middle}
+.nut-but::after{content:'';position:absolute;inset:-7px}
