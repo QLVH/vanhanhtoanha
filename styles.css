@@ -516,3 +516,4 @@ header.dau .ngu-canh:disabled{opacity:1;color:#fff}
 /* v141: mọi vai trò cùng quy tắc màu: cam = việc chính, trắng = nút phụ, xanh đậm = đầu trang, thẻ ca và mục đang chọn, đỏ = đăng xuất / nguy hiểm */
 .kieu-chung .nut-chinh #nutViecHomNay{padding-left:4px;padding-right:4px;gap:5px;font-size:16px}.kieu-chung .nut-chinh .so-viec{flex:none;min-width:24px;margin-left:0;padding:1px 6px}.kieu-chung #nutViecHomNay:not(.chinh){background:#fff;border-color:var(--vien);color:inherit;font-weight:400}.kieu-chung .nut-chinh .nut-nk{background:var(--camnut);border-color:var(--camnut)}
 .ql-bp{border-bottom:1px solid var(--vien)}.ql-bp:last-child{border-bottom:0}.ql-bp summary{list-style:none;cursor:pointer;border-bottom:0}.ql-bp summary::-webkit-details-marker{display:none}.ql-bp[open]>summary .mui{transform:rotate(90deg)}.ql-bp>a.ti-dong{padding-left:20px}
+.nv-bp{font-weight:600;margin:4px 4px 6px}
