@@ -431,3 +431,21 @@ button.ti-dong{font:inherit;cursor:pointer}
 .ds-muc .ti-icon,.the-da .ti-icon{width:42px;height:42px}
 .the-da{width:100%;text-align:left}
 .the-da .gian{display:flex;flex-direction:column}
+/* v123: số tổng hợp (lưới 2 cột hoặc 1 hàng vuốt ngang), trạng thái dữ liệu, trang Hệ thống chia nhóm */
+.luoi-so{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.luot-so{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;margin:0 -12px 14px;padding:0 12px 6px;scroll-padding-left:12px;-webkit-overflow-scrolling:touch}
+.luot-so>.the{flex:0 0 156px;scroll-snap-align:start}
+.the-so{margin:0;padding:12px;display:flex;flex-direction:column;gap:2px;text-decoration:none;color:inherit}
+.the-so b{font-size:26px;line-height:1.2}
+.chu-la{color:var(--la)}
+button.the-da{display:block}button.the-da.hang{display:flex}.the-da:disabled{opacity:.6}
+.dong-bo{display:flex;align-items:center;gap:7px;margin-top:8px;padding-top:8px;border-top:1px solid #eef0f3}
+.cham{width:9px;height:9px;border-radius:50%;background:#b6bec8;flex:none}.cham.ok{background:#22a559}
+.dong-ke{padding:10px 0;margin:0}.dong-ke+.dong-ke{border-top:1px solid #eef0f3}
+.gat-hang{cursor:pointer;color:inherit;font-size:inherit}
+.gat-o{appearance:none;-webkit-appearance:none;flex:none;width:50px;height:30px;min-height:0;margin:0;padding:0;border:0;border-radius:15px;background:#c3cad3;position:relative;transition:background .15s}
+.gat-o::after{content:'';position:absolute;left:3px;top:3px;width:24px;height:24px;border-radius:50%;background:#fff;transition:transform .15s}
+.gat-o:checked{background:var(--la)}.gat-o:checked::after{transform:translateX(20px)}.gat-o:disabled{opacity:.5}
+.o-chon{width:24px;height:24px;min-height:0;flex:none;margin:0}
+.ti-gap{border-bottom:1px solid #eef0f3}.ti-gap .ti-dong{width:100%;border:0;background:none}#oPin{padding-bottom:4px}
+.dong-bo .nhan{margin-left:auto}
