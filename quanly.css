@@ -83,3 +83,6 @@ td .phu{color:var(--xam);font-size:12px}
 
 .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#263238;color:#fff;padding:10px 18px;border-radius:8px;z-index:50}
 .tab{flex-wrap:wrap}.tab button{white-space:nowrap}
+/* v115: bảng Nhập xuất kho: ghi chú dài tự xuống dòng, không ép cột Vật tư và Người */
+td.rong{min-width:150px}
+td.ghi-chu{min-width:220px;max-width:420px;color:var(--xam);overflow-wrap:anywhere}
