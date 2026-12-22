@@ -1,6 +1,6 @@
-// Dán link web app Apps Script (kết thúc bằng /exec) vào giữa hai dấu nháy.
+// Địa chỉ máy chủ Supabase (Singapore).
 window.QLVH_CONFIG = {
-  API_URL: 'https://script.google.com/macros/s/AKfycbxnecMYmgnJHDrFYR9WsFUAuGj0AvxWXMyPfJ__uF1xgqdp5jPA2kQD81IqA46BfBmC/exec',
+  API_URL: 'https://suxvmrhkansjcfdxstna.supabase.co/functions/v1/api?forceFunctionRegion=ap-southeast-1',
   TEN_APP: 'QLVH Tòa nhà',
   GOC_QR: 'https://qlvhtn.com/',   // v110: gốc link in trong tem QR, phải kết thúc bằng dấu /. Không đổi khi chuyển app sang nơi khác
   HOTLINE: '0988938968',   // số hiện ở nút "Quên thông tin đăng nhập?"
