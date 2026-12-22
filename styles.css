@@ -304,7 +304,7 @@ body:has(#caiAppHop) .cai-app-bang{display:none}
 .tab-deu{flex-wrap:nowrap;overflow:visible}
 .tab-deu button{flex:1 1 0;min-width:0;padding:6px 4px;text-align:center;overflow:hidden;text-overflow:ellipsis}
 @media (max-width:400px){.tab-deu button{font-size:13px;padding:6px 2px}}
-.tab-deu.tab-3{display:grid;grid-template-columns:repeat(3,1fr)}   /* v137: hơn 4 thẻ thì xếp 2 hàng */
+.tab-deu.tab-3{display:grid;grid-template-columns:repeat(3,1fr)}.tab-deu.tab-4{grid-template-columns:repeat(4,1fr)}   /* v137: hơn 4 thẻ thì xếp 2 hàng */
 @media (max-width:340px){.tab-deu{gap:3px}.tab-deu button{font-size:12px;padding:6px 1px}}
 /* v83: QR tổng — in hàng loạt tem QR ra A4 */
 .qr-in-thanh{position:sticky;bottom:calc(64px + env(safe-area-inset-bottom));padding:8px 12px;background:linear-gradient(transparent,var(--nen,#f3f5f7) 30%)}
