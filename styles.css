@@ -449,3 +449,12 @@ button.the-da{display:block}button.the-da.hang{display:flex}.the-da:disabled{opa
 .o-chon{width:24px;height:24px;min-height:0;flex:none;margin:0}
 .ti-gap{border-bottom:1px solid #eef0f3}.ti-gap .ti-dong{width:100%;border:0;background:none}#oPin{padding-bottom:4px}
 .dong-bo .nhan{margin-left:auto}
+
+.tem2{container-type:inline-size;width:100%;break-inside:avoid;page-break-inside:avoid;background:#fff;color:#000}
+.tem2-khung{aspect-ratio:5/3;border:1px dashed #888;padding:2.5cqw;display:flex;flex-direction:column;overflow:hidden;box-sizing:border-box}
+.tem2-da{text-align:center;font-weight:700;font-size:5cqw;line-height:1.3;border-bottom:1px solid #000;padding-bottom:1cqw;white-space:nowrap;overflow:hidden}
+.tem2-than{flex:1;min-height:0;display:flex;align-items:center;gap:2cqw}
+.tem2-ma{flex:0 0 45cqw}.tem2-ma svg{display:block;width:100%;height:auto}
+.tem2-chu{flex:1;min-width:0;text-align:center;font-family:Arial,sans-serif}
+.tem2-chu b{display:block;line-height:1.25}
+.tem2-chu span{display:block;margin-top:5cqw;font-size:3.6cqw;font-weight:700}
