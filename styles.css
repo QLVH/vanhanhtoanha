@@ -458,3 +458,5 @@ button.the-da{display:block}button.the-da.hang{display:flex}.the-da:disabled{opa
 .tem2-chu{flex:1;min-width:0;text-align:center;font-family:Arial,sans-serif}
 .tem2-chu b{display:block;line-height:1.25}
 .tem2-chu span{display:block;margin-top:5cqw;font-size:3.6cqw;font-weight:700}
+/* v127: biểu đồ tiêu thụ năng lượng */
+.nl-bd g path{fill:#257de0;opacity:.55}.nl-bd g.bat path{opacity:1}#nlChon{margin-top:6px}
