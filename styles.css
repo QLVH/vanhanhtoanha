@@ -383,3 +383,5 @@ a.tt-nut-quet{display:block;text-align:center;font-size:19px;padding:18px 12px;m
 .tb-bieu{font-size:26px;width:36px;text-align:center}
 .the.tb-nay{border-color:#9ad3a8;background:#f6fcf7}
 .do-chu{color:var(--do);border-color:#f3c1bd;background:#fff;white-space:nowrap}
+.nhac-anh{font-size:12.5px;color:#8a5a00;background:#fff8e1;border:1px solid #ffe08a;border-radius:8px;padding:6px 9px;margin:0 0 6px}
+.ghi-chu-gui{font-size:12.5px;color:var(--xam,#607d8b);text-align:center;margin:8px 4px 0}
