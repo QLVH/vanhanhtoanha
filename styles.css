@@ -512,4 +512,7 @@ header.dau .ngu-canh:disabled{opacity:1;color:#fff}
 .dong-ten{display:flex;align-items:center;gap:8px;padding:10px 14px 0;color:var(--xam);font-size:14px}.dong-ten>span:first-child{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .dong-ten .thoi-tiet{flex-direction:row;align-items:center;gap:6px;padding:0;background:none;color:var(--xam)}.dong-ten .thoi-tiet.an{display:none}.dong-ten .thoi-tiet .noi{max-width:90px}
 .tabs a{position:relative}.tabs a .cham{position:absolute;top:2px;left:calc(50% + 6px);width:auto;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--camnut);color:#fff;font-size:11px;line-height:18px;text-align:center}
-.tabs[data-bo="tbp-ky_thuat"] a{font-size:12px;letter-spacing:-.2px}
+.kieu-chung .tabs:has(a:nth-child(5)) a{font-size:12px;letter-spacing:-.2px}
+/* v141: mọi vai trò cùng quy tắc màu: cam = việc chính, trắng = nút phụ, xanh đậm = đầu trang, thẻ ca và mục đang chọn, đỏ = đăng xuất / nguy hiểm */
+.kieu-chung #nutViecHomNay{background:#fff;border-color:var(--vien);color:inherit;font-weight:400}.kieu-chung #nutViecHomNay.chinh .so-viec{background:var(--camnut);color:#fff}.kieu-chung .nut-chinh .nut-nk{background:var(--camnut);border-color:var(--camnut)}
+.ql-bp{border-bottom:1px solid var(--vien)}.ql-bp:last-child{border-bottom:0}.ql-bp summary{list-style:none;cursor:pointer;border-bottom:0}.ql-bp summary::-webkit-details-marker{display:none}.ql-bp[open]>summary .mui{transform:rotate(90deg)}.ql-bp>a.ti-dong{padding-left:20px}
