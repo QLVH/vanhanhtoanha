@@ -500,3 +500,10 @@ label.chon-o{display:flex;align-items:center;gap:8px;margin:10px 0 4px}label.cho
   .pk-bang thead{display:table-header-group}.pk-bang tr{break-inside:avoid}.pk-ky{gap:10mm;margin-top:10mm}.pk-ky i{min-height:24mm;font-size:10.5pt}.pk-ky span{font-size:11pt}
   .phieu-kho .nhan,.pk-duyet,.pk-bang th,.pk-bang .pk-tong td{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
+/* v138: màn của Kỹ sư trưởng (kythuat.js) */
+.kt-nhom{padding:0}.kt-dau{display:flex;align-items:center;gap:10px;padding:8px 12px;list-style:none;min-height:48px}summary.kt-dau{cursor:pointer}.kt-dau::-webkit-details-marker{display:none}.kt-dau .ti-icon{width:32px;height:32px;flex:none}
+.kt-dau>.gian,.kt-dong>.gian{flex:1;min-width:0}.kt-mua{margin-top:10px}.kt-trong .kt-dau b{font-weight:500}
+.kt-dong{display:flex;align-items:center;gap:8px;padding:9px 12px;border-top:1px solid var(--vien);text-decoration:none;color:inherit}.kt-dong b{font-weight:600;font-size:15px}
+.kt-dong .gian>*,.kt-tq .gian>*,.kt-cc .gian>*{display:block;min-width:0;overflow-wrap:anywhere}.kt-tq,.kt-cc{text-decoration:none;color:inherit}
+.kt-them{color:var(--xanh);display:block;padding:10px 12px;border-top:1px solid var(--vien)}.kt-nut .nut{padding:11px 4px}.kt-chu{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:4px}
+.kt-ba{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:8px;margin-top:8px}.kt-ba input,.kt-mua .hang input{min-width:0}
