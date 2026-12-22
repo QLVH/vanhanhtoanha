@@ -32,6 +32,8 @@ label{display:block;font-size:14px;color:var(--xam);margin:12px 0 4px}
 input,select,textarea{font:inherit;width:100%;padding:11px 12px;border:1px solid var(--vien);border-radius:10px;background:#fff}
 textarea{min-height:80px}
 .hai{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.hai>*,.hai input{min-width:0;max-width:100%}
+.tb-con{margin:-2px 0 10px}.tb-con summary{font-size:13px;color:#5b6775;padding:4px 2px 8px;cursor:pointer}
 .chon{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
 .chon button.bat.la{outline:3px solid #9fd8b2}.chon button.bat.do{outline:3px solid #f2a9a3}
 .chon button:not(.bat){background:#fff;color:#1d252c;border-color:var(--vien)}
