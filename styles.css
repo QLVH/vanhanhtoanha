@@ -286,7 +286,7 @@ header.dau h1{min-width:0}
 .tuan-o small{opacity:.7;font-size:14px}.tuan-o.nay{outline:2px solid #2f6fed}
 .tuan-o .ca-o{min-width:28px;text-align:center;border-radius:6px;padding:2px 4px;font-weight:700}
 
-.tb-moi{display:flex;align-items:center;gap:8px;background:#fff4e0;border-color:#f3d19e;text-decoration:none;color:#1d252c}.tb-moi span:nth-child(2){flex:1;font-size:14px;line-height:1.35}.tb-xem{color:#b45309;font-weight:700;white-space:nowrap}
+.tb-moi{display:flex;align-items:center;gap:8px;background:#fff4e0;border-color:#f3d19e;text-decoration:none;color:#1d252c}.tb-moi span:nth-child(2){flex:1;font-size:14px;line-height:1.35}.tb-day{flex-wrap:wrap}.tb-day span:nth-child(2){flex:1 1 200px}.tb-day button{flex:1 1 auto;min-height:44px;margin:0}.tb-xem{color:#b45309;font-weight:700;white-space:nowrap}
 .cai-app-bang{position:fixed;left:10px;right:10px;bottom:calc(66px + env(safe-area-inset-bottom));z-index:40;display:flex;align-items:center;gap:6px;background:#13294b;color:#fff;border-radius:14px;padding:6px 6px 6px 10px;box-shadow:0 6px 20px #0004}
 .cai-app-nut{flex:1;background:none;border:0;color:#fff;font:600 15px/1.3 inherit;text-align:left;padding:8px 4px}
 .cai-app-tat{background:#ffffff22;border:0;color:#fff;border-radius:50%;width:32px;height:32px;font-size:15px}
