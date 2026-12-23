@@ -5,22 +5,53 @@
 <meta name="robots" content="noindex, nofollow">
 <script>/* © 2026 QLVH. Bản quyền thuộc QLVH. */(function(){var h=location.hostname;if(h==='localhost'||h==='127.0.0.1'||h==='qlvh.github.io'||/(^|\.)qlvhtn\.(com|pages\.dev)$/.test(h))return;location.replace('https://qlvhtn.com/'+location.pathname.split('/').pop()+location.search+location.hash);})();</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#13294b">
+<meta name="theme-color" content="#0f172a">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="apple-mobile-web-app-title" content="QLVH">
 <meta name="application-name" content="QLVH">
 <title>QLVH</title>
-<link rel="manifest" href="manifest.json?v=107">
+<link rel="manifest" href="manifest.json?v=165">
 <link rel="icon" type="image/png" href="logo-qlvh.png">
 <link rel="apple-touch-icon" href="logo-qlvh-180.png">
-<link rel="stylesheet" href="bieutuong.css?v=164">
-<link rel="stylesheet" href="styles.css?v=164">
+<link rel="stylesheet" href="bieutuong.css?v=165">
+<link rel="stylesheet" href="styles.css?v=165">
+<style>/* v165 (Anh Đức): màn chờ khởi động */
+#cho{position:fixed;inset:0;z-index:2147483647;display:flex;flex-direction:column;align-items:center;justify-content:center;box-sizing:border-box;padding:24px calc(24px + env(safe-area-inset-right)) calc(24px + env(safe-area-inset-bottom)) calc(24px + env(safe-area-inset-left));background:#0f172a radial-gradient(circle at 50% 38%,#1e2d4a 0,#0f172a 62%);text-align:center;opacity:1;transition:opacity .4s ease;touch-action:none}
+#cho.tan{opacity:0;pointer-events:none}
+#cho .dn-logo{width:104px;height:104px;margin:0 0 28px;border-radius:26px;box-shadow:0 14px 36px rgba(0,0,0,.42),0 0 0 1px rgba(255,255,255,.07)}
+#choChao{max-width:330px;margin:0;color:#f8fafc;font-size:19px;font-weight:600;line-height:1.45}#choChao span{display:inline-block}
+.cho-tai{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:26px;color:#94a3b8;font-size:13px;line-height:1.4}
+.cho-tai i{flex:none;width:18px;height:18px;box-sizing:border-box;border:2px solid rgba(148,163,184,.28);border-top-color:#f8fafc;border-radius:50%;animation:choXoay .8s linear infinite}
+@keyframes choXoay{to{transform:rotate(360deg)}}
+body.dang-cho{overflow:hidden}body.dang-cho #tabs,body.dang-cho .cai-app-bang{visibility:hidden}
+</style>
 </head>
-<body>
+<body class="dang-cho">
+<div id="cho" role="status"><div class="dn-logo"></div><p id="choChao"></p><div class="cho-tai"><i></i><span>Đang đồng bộ dữ liệu vận hành...</span></div></div>
+<script>/* v165: lời chào theo giờ trên máy; ẩn màn chờ khi màn đầu tiên đã có nội dung. Để ngay trong trang để hiện trước khi tải xong app.js */
+(function(){
+  var h=new Date().getHours(),d=document,b=d.body,cho=d.getElementById('cho'),ten='',lan=0,t0=Date.now(),xong=false;
+  function doc(k){try{return JSON.parse(localStorage.getItem('qlvh_'+k)||'null')}catch(x){return null}}
+  // tên gọi: chữ cuối của họ tên, chỉ khi máy đang đăng nhập
+  if(doc('token')){var n=doc('nguoiDung');ten=String(n&&n.ho_ten||'').split(/\s+-\s+|\(/)[0].trim().split(/\s+/).pop()}
+  var c=h>=5&&h<11?['buổi sáng','Chúc một ngày làm việc vui vẻ']:h>=11&&h<13?['buổi trưa','Nghỉ ngơi nạp năng lượng nhé']:h>=13&&h<18?['buổi chiều','Chúc bạn làm việc thật suôn sẻ']:h>=18&&h<22?['buổi tối','Hoàn thành tốt công việc nhé']:['ca đêm','Chúc bạn trực đêm bình an'];
+  var o=d.getElementById('choChao'),v=d.createElement('span');v.textContent=c[1];o.textContent='Chào '+c[0]+(ten?' '+ten:'')+'! ';o.appendChild(v);
+  // mở app: giữ tối thiểu 1,2 giây cho kịp đọc lời chào. Mở từ mã QR hoặc app tự nạp lại thì vào ngay khi xong
+  try{lan=sessionStorage.getItem('qlvh_daMo')||/[?&#](q|meter|patrol|clean)=/.test(location.href)?0:1200;sessionStorage.setItem('qlvh_daMo','1')}catch(x){}
+  function an(){
+    if(xong)return;xong=true;if(theo)theo.disconnect();
+    b.classList.remove('dang-cho');var m=d.querySelector('meta[name=theme-color]');if(m)m.content=d.querySelector('.dn-khung')?'#ffffff':'#13294b';
+    cho.classList.add('tan');setTimeout(function(){cho.remove()},450);
+  }
+  function xem(){var a=d.getElementById('app'),t=a&&a.querySelector(':scope>.tai');if(a&&a.firstElementChild&&(!t||t.querySelector('button')))setTimeout(an,Math.max(0,lan-(Date.now()-t0)))}
+  var theo=window.MutationObserver?new MutationObserver(xem):null;
+  d.addEventListener('DOMContentLoaded',function(){if(theo)theo.observe(d.getElementById('app'),{childList:true,subtree:true});xem()});
+  setTimeout(an,15000);   // mạng quá chậm hoặc lỗi: không để màn chờ che app mãi
+})();</script>
 <div id="mang" class="mang an">Mất sóng. Phiếu vẫn lưu trên máy và tự gửi khi có sóng.</div>
-<main id="app"><div class="tai">Đang mở app…</div></main>
+<main id="app"><div class="tai">Đang tải…</div></main>
 <nav id="tabs" class="tabs an">
   <a href="#/nhatky" data-tab="nhatky"><i class="bt bt-phieu"></i><span>Nhật ký</span></a>
   <a href="#/dinhky" data-tab="dinhky"><i class="bt bt-lich"></i><span>Định kỳ</span></a>
@@ -29,16 +60,16 @@
   <a href="#/suco" data-tab="suco"><i class="bt bt-canh-bao"></i><span>Sự cố</span></a>
 </nav>
 <div id="toast" class="toast an"></div>
-<script src="chung.js?v=164"></script>
-<script src="config.js?v=164"></script>
-<script src="api.js?v=164"></script>
+<script src="chung.js?v=165"></script>
+<script src="config.js?v=165"></script>
+<script src="api.js?v=165"></script>
 <script src="db.js?v=55"></script>
-<script src="thoitiet.js?v=164"></script>
-<script src="sinhtrac.js?v=164"></script>
-<script src="dieukhoan.js?v=164"></script>
-<script src="kythuat.js?v=164"></script>
-<script src="app.js?v=164"></script>
-<script src="sinhhoc.js?v=164"></script>
-<script src="caiapp.js?v=164"></script>
+<script src="thoitiet.js?v=165"></script>
+<script src="sinhtrac.js?v=165"></script>
+<script src="dieukhoan.js?v=165"></script>
+<script src="kythuat.js?v=165"></script>
+<script src="app.js?v=165"></script>
+<script src="sinhhoc.js?v=165"></script>
+<script src="caiapp.js?v=165"></script>
 </body>
 </html>
