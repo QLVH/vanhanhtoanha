@@ -12,24 +12,29 @@
 <meta name="apple-mobile-web-app-title" content="QLVH">
 <meta name="application-name" content="QLVH">
 <title>QLVH</title>
-<link rel="manifest" href="manifest.json?v=166">
+<link rel="manifest" href="manifest.json?v=167">
 <link rel="icon" type="image/png" href="logo-qlvh.png">
 <link rel="apple-touch-icon" href="logo-qlvh-180.png">
-<link rel="stylesheet" href="bieutuong.css?v=166">
-<link rel="stylesheet" href="styles.css?v=166">
+<link rel="stylesheet" href="bieutuong.css?v=167">
+<link rel="stylesheet" href="styles.css?v=167">
 <style>/* v165 (Anh Đức): màn chờ khởi động */
-#cho{position:fixed;inset:0;z-index:2147483647;display:flex;flex-direction:column;align-items:center;justify-content:center;box-sizing:border-box;padding:24px calc(24px + env(safe-area-inset-right)) calc(24px + env(safe-area-inset-bottom)) calc(24px + env(safe-area-inset-left));background:#0f172a radial-gradient(circle at 50% 38%,#1e2d4a 0,#0f172a 62%);text-align:center;opacity:1;transition:opacity .4s ease;touch-action:none}
+#cho{position:fixed;inset:0;z-index:2147483647;background:#13294b;text-align:center;opacity:1;transition:opacity .4s ease;touch-action:none}
 #cho.tan{opacity:0;pointer-events:none}
-#cho .dn-logo{width:104px;height:104px;margin:0 0 28px;border-radius:26px;box-shadow:0 14px 36px rgba(0,0,0,.42),0 0 0 1px rgba(255,255,255,.07)}
-#choChao{max-width:330px;margin:0;color:#f8fafc;font-size:19px;font-weight:600;line-height:1.45}#choChao span{display:inline-block}
-.cho-tai{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:26px;color:#94a3b8;font-size:13px;line-height:1.4}
+/* v167: màn chờ Android chỉ còn nền trơn; logo và lời chào hiện ở đây */
+#cho .dn-logo{position:absolute;left:50%;top:50%;width:104px;height:104px;margin:0;border-radius:26px;box-shadow:0 14px 36px rgba(0,0,0,.42);transform:translate(-50%,-134px);animation:choLogo .6s cubic-bezier(.2,.8,.3,1.3) backwards}
+@keyframes choLogo{from{opacity:0;transform:translate(-50%,-134px) scale(.6)}}
+.cho-chu{position:absolute;left:24px;right:24px;top:calc(50% + 6px)}
+#choChao{max-width:330px;margin:0 auto;color:#f8fafc;font-size:19px;font-weight:600;line-height:1.45}#choChao span{display:block}
+#choChao b{display:inline-block;font-weight:inherit;white-space:pre;opacity:0;animation:choChu .45s ease forwards}
+@keyframes choChu{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.cho-tai{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:26px;color:#94a3b8;font-size:13px;line-height:1.4;opacity:0;animation:choChu .4s 1.2s ease forwards}
 .cho-tai i{flex:none;width:18px;height:18px;box-sizing:border-box;border:2px solid rgba(148,163,184,.28);border-top-color:#f8fafc;border-radius:50%;animation:choXoay .8s linear infinite}
 @keyframes choXoay{to{transform:rotate(360deg)}}
 body.dang-cho{overflow:hidden}body.dang-cho #tabs,body.dang-cho .cai-app-bang{visibility:hidden}
 </style>
 </head>
 <body class="dang-cho">
-<div id="cho" role="status"><div class="dn-logo"></div><p id="choChao"></p><div class="cho-tai"><i></i><span>Đang đồng bộ dữ liệu vận hành...</span></div></div>
+<div id="cho" role="status"><div class="dn-logo"></div><div class="cho-chu"><p id="choChao"></p><div class="cho-tai"><i></i><span>Đang đồng bộ dữ liệu vận hành...</span></div></div></div>
 <script>/* v165: lời chào theo giờ trên máy; ẩn màn chờ khi màn đầu tiên đã có nội dung. Để ngay trong trang để hiện trước khi tải xong app.js */
 (function(){
   var h=new Date().getHours(),d=document,b=d.body,cho=d.getElementById('cho'),ten='',lan=0,t0=Date.now(),xong=false;
@@ -37,9 +42,9 @@ body.dang-cho{overflow:hidden}body.dang-cho #tabs,body.dang-cho .cai-app-bang{vi
   // tên gọi: chữ cuối của họ tên, chỉ khi máy đang đăng nhập
   if(doc('token')){var n=doc('nguoiDung');ten=String(n&&n.ho_ten||'').split(/\s+-\s+|\(/)[0].trim().split(/\s+/).pop()}
   var c=h>=5&&h<11?['buổi sáng','Chúc một ngày làm việc vui vẻ']:h>=11&&h<13?['buổi trưa','Nghỉ ngơi nạp năng lượng nhé']:h>=13&&h<18?['buổi chiều','Chúc bạn làm việc thật suôn sẻ']:h>=18&&h<22?['buổi tối','Hoàn thành tốt công việc nhé']:['ca đêm','Chúc bạn trực đêm bình an'];
-  var o=d.getElementById('choChao'),v=d.createElement('span');v.textContent=c[1];o.textContent='Chào '+c[0]+(ten?' '+ten:'')+'! ';o.appendChild(v);
+  var o=d.getElementById('choChao'),tu=0;o.textContent='';['Chào '+c[0]+(ten?' '+ten:'')+'!',c[1]].forEach(function(dong){var v=d.createElement('span');dong.split(' ').forEach(function(chu,i){var e=d.createElement('b');e.textContent=(i?' ':'')+chu;e.style.animationDelay=(.4+tu++*.07)+'s';v.appendChild(e)});o.appendChild(v)});
   // mở app: giữ tối thiểu 1,2 giây cho kịp đọc lời chào. Mở từ mã QR hoặc app tự nạp lại thì vào ngay khi xong
-  try{lan=sessionStorage.getItem('qlvh_daMo')||/[?&#](q|meter|patrol|clean)=/.test(location.href)?0:1200;sessionStorage.setItem('qlvh_daMo','1')}catch(x){}
+  try{lan=sessionStorage.getItem('qlvh_daMo')||/[?&#](q|meter|patrol|clean)=/.test(location.href)?0:2200;sessionStorage.setItem('qlvh_daMo','1')}catch(x){}
   function an(){
     if(xong)return;xong=true;if(theo)theo.disconnect();
     b.classList.remove('dang-cho');var m=d.querySelector('meta[name=theme-color]');if(m)m.content=d.querySelector('.dn-khung')?'#ffffff':'#13294b';
@@ -60,16 +65,16 @@ body.dang-cho{overflow:hidden}body.dang-cho #tabs,body.dang-cho .cai-app-bang{vi
   <a href="#/suco" data-tab="suco"><i class="bt bt-canh-bao"></i><span>Sự cố</span></a>
 </nav>
 <div id="toast" class="toast an"></div>
-<script src="chung.js?v=166"></script>
-<script src="config.js?v=166"></script>
-<script src="api.js?v=166"></script>
+<script src="chung.js?v=167"></script>
+<script src="config.js?v=167"></script>
+<script src="api.js?v=167"></script>
 <script src="db.js?v=55"></script>
-<script src="thoitiet.js?v=166"></script>
-<script src="sinhtrac.js?v=166"></script>
-<script src="dieukhoan.js?v=166"></script>
-<script src="kythuat.js?v=166"></script>
-<script src="app.js?v=166"></script>
-<script src="sinhhoc.js?v=166"></script>
-<script src="caiapp.js?v=166"></script>
+<script src="thoitiet.js?v=167"></script>
+<script src="sinhtrac.js?v=167"></script>
+<script src="dieukhoan.js?v=167"></script>
+<script src="kythuat.js?v=167"></script>
+<script src="app.js?v=167"></script>
+<script src="sinhhoc.js?v=167"></script>
+<script src="caiapp.js?v=167"></script>
 </body>
 </html>

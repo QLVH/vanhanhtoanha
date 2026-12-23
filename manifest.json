@@ -8,7 +8,7 @@
   "display": "standalone",
   "orientation": "portrait",
   "lang": "vi",
-  "background_color": "#0f172a",
+  "background_color": "#13294b",
   "theme_color": "#13294b",
   "icons": [
     {
@@ -24,7 +24,13 @@
       "purpose": "any"
     },
     {
-      "src": "logo-qlvh-maskable.png",
+      "src": "logo-qlvh-mh-334.png",
+      "sizes": "334x334",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "man-cho-trong-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
