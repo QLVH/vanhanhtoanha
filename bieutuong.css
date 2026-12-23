@@ -141,3 +141,6 @@ body .dn-khung .dangnhap{max-width:420px;margin:0 auto;padding:0;background:none
 .dn-khung .dn-chan{padding:0;text-align:center;font-size:12px;line-height:1.5;color:#64748b}
 @media (max-height:600px){body .dn-khung{--cao:46px;gap:6px;padding-top:calc(12px + env(safe-area-inset-top))}.dn-khung .dangnhap label:not(.dk-o),.dn-khung .dangnhap .dk-o{margin-top:8px}.dn-khung .dn-nut{margin-top:10px}}
 @media (max-height:680px){.dn-khung:has(.dn-dk) .dn-luu-y{display:none}.dn-khung:has(.dn-dk) .dn-logo{width:44px;height:44px;margin-bottom:4px;border-radius:11px}}
+/* v164: 2 trang vuốt qua lại (Ca này | 5 ngày gần nhất) và dòng tổng hợp quét */
+.hai-trang{display:flex;gap:4px;margin:0 0 10px;padding:3px;border-radius:12px;background:#e2e8f0}.hai-trang a{flex:1;display:flex;align-items:center;justify-content:center;min-height:40px;border-radius:9px;color:#334155;font-size:15px;font-weight:600;text-decoration:none}.hai-trang a.bat{background:#fff;color:#102a43;box-shadow:0 1px 3px rgba(16,42,67,.18)}
+.the.q5{gap:10px;padding:9px 12px;margin-bottom:6px}.q5 .mo{display:block;font-size:13px}.q5-ca{flex:0 0 auto;min-width:84px;max-width:42%}.q5 .gian{min-width:0;overflow-wrap:anywhere}
