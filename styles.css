@@ -517,3 +517,14 @@ header.dau .ngu-canh:disabled{opacity:1;color:#fff}
 .kieu-chung .nut-chinh #nutViecHomNay{padding-left:4px;padding-right:4px;gap:5px;font-size:16px}.kieu-chung .nut-chinh .so-viec{flex:none;min-width:24px;margin-left:0;padding:1px 6px}.kieu-chung #nutViecHomNay:not(.chinh){background:#fff;border-color:var(--vien);color:inherit;font-weight:400}.kieu-chung .nut-chinh .nut-nk{background:var(--camnut);border-color:var(--camnut)}
 .ql-bp{border-bottom:1px solid var(--vien)}.ql-bp:last-child{border-bottom:0}.ql-bp summary{list-style:none;cursor:pointer;border-bottom:0}.ql-bp summary::-webkit-details-marker{display:none}.ql-bp[open]>summary .mui{transform:rotate(90deg)}.ql-bp>a.ti-dong{padding-left:20px}
 .nv-bp{font-weight:600;margin:4px 4px 6px}
+/* v153 (Anh Đức): nút Vào ca / Ra ca ở màn chính; vùng bấm tối thiểu 44 px (chỗ chật thì hình giữ nhỏ, vùng bấm mở rộng ra ngoài) */
+header.dau a.nut-ca{flex:none;display:inline-flex;align-items:center;gap:5px;height:46px;padding:0 10px;border-radius:12px;background:#fff;color:var(--xanh);font-size:15px;font-weight:700;white-space:nowrap}
+header.dau a.nut-ca.xong{background:rgba(255,255,255,.12);color:#fff}
+header.dau>a[href]:not([class]):not([title]){flex:none;display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;margin:-6px 0 -6px -12px;padding:0 0 4px;font-size:30px;line-height:1}
+.loc{padding:5px 0;margin-top:-5px;margin-bottom:1px}
+.loc button{min-height:36px;position:relative}
+.tab-deu button{overflow:visible}
+.loc button::after,.nut-nho::after{content:"";position:absolute;inset:-5px -3px}
+.nut-nho{position:relative;min-height:36px;padding:5px 12px}
+.nut-nho+.nut-nho{margin-left:8px}
+.tuan-o small{font-size:12px}
