@@ -145,3 +145,7 @@ body .dn-khung .dangnhap{max-width:420px;margin:0 auto;padding:0;background:none
 .hai-trang{display:flex;gap:4px;margin:0 0 10px;padding:3px;border-radius:12px;background:#e2e8f0}.hai-trang a{flex:1;display:flex;align-items:center;justify-content:center;min-height:40px;border-radius:9px;color:#334155;font-size:15px;font-weight:600;text-decoration:none}.hai-trang a.bat{background:#fff;color:#102a43;box-shadow:0 1px 3px rgba(16,42,67,.18)}
 .the.q5{gap:10px;padding:9px 12px;margin-bottom:6px}.q5 .mo{display:block;font-size:13px}.q5-ca{flex:0 0 auto;min-width:84px;max-width:42%}.q5 .gian{min-width:0;overflow-wrap:anywhere}
 .dn-khung .dangnhap .dn-quen{display:flex;flex-wrap:wrap;justify-content:center;gap:0 12px}
+/* v174: "Đăng ký gói miễn phí" dài hơn, giữ hai liên kết cùng một hàng trên điện thoại */
+.dn-khung .dangnhap .dn-quen .lien-ket{white-space:nowrap}
+@media (max-width:400px){.dn-khung .dangnhap .dn-quen{gap:0 4px}.dn-khung .dangnhap .dn-quen .lien-ket{padding:10px 4px}}
+@media (max-width:374px){.dn-khung .dangnhap .dn-quen .lien-ket{font-size:12px}}
