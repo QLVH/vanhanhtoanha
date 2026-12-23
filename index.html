@@ -12,11 +12,11 @@
 <meta name="apple-mobile-web-app-title" content="QLVH">
 <meta name="application-name" content="QLVH">
 <title>QLVH</title>
-<link rel="manifest" href="manifest.json?v=176">
+<link rel="manifest" href="manifest.json?v=178">
 <link rel="icon" type="image/png" href="logo-qlvh.png">
 <link rel="apple-touch-icon" href="logo-qlvh-180.png">
-<link rel="stylesheet" href="bieutuong.css?v=176">
-<link rel="stylesheet" href="styles.css?v=176">
+<link rel="stylesheet" href="bieutuong.css?v=178">
+<link rel="stylesheet" href="styles.css?v=178">
 <style>/* v165 (Anh Đức): màn chờ khởi động */
 #cho{position:fixed;inset:0;z-index:2147483647;background:#13294b;text-align:center;opacity:1;transition:opacity .4s ease;touch-action:none}
 #cho.tan{opacity:0;pointer-events:none}
@@ -44,7 +44,7 @@ body.dang-cho{overflow:hidden}body.dang-cho #tabs,body.dang-cho .cai-app-bang{vi
   var c=h>=5&&h<11?['buổi sáng','Chúc một ngày làm việc vui vẻ']:h>=11&&h<13?['buổi trưa','Nghỉ ngơi nạp năng lượng nhé']:h>=13&&h<18?['buổi chiều','Chúc bạn làm việc thật suôn sẻ']:h>=18&&h<22?['buổi tối','Hoàn thành tốt công việc nhé']:['ca đêm','Chúc bạn trực đêm bình an'];
   var o=d.getElementById('choChao'),tu=0;o.textContent='';['Chào '+c[0]+(ten?' '+ten:'')+'!',c[1]].forEach(function(dong){var v=d.createElement('span');dong.split(' ').forEach(function(chu,i){var e=d.createElement('b');e.textContent=(i?' ':'')+chu;e.style.animationDelay=(.4+tu++*.07)+'s';v.appendChild(e)});o.appendChild(v)});
   // mở app: giữ tối thiểu 1,2 giây cho kịp đọc lời chào. Mở từ mã QR hoặc app tự nạp lại thì vào ngay khi xong
-  try{lan=sessionStorage.getItem('qlvh_daMo')||/[?&#](q|meter|patrol|clean)=/.test(location.href)?0:2200;sessionStorage.setItem('qlvh_daMo','1')}catch(x){}
+  try{lan=sessionStorage.getItem('qlvh_daMo')||/[?&#](q|meter|patrol|clean|tin)=/.test(location.href)?0:2200;sessionStorage.setItem('qlvh_daMo','1')}catch(x){}
   function an(){
     if(xong)return;xong=true;if(theo)theo.disconnect();
     b.classList.remove('dang-cho');var m=d.querySelector('meta[name=theme-color]');if(m)m.content=d.querySelector('.dn-khung')?'#ffffff':'#13294b';
@@ -65,16 +65,17 @@ body.dang-cho{overflow:hidden}body.dang-cho #tabs,body.dang-cho .cai-app-bang{vi
   <a href="#/suco" data-tab="suco"><i class="bt bt-canh-bao"></i><span>Sự cố</span></a>
 </nav>
 <div id="toast" class="toast an"></div>
-<script src="chung.js?v=176"></script>
-<script src="config.js?v=176"></script>
-<script src="api.js?v=176"></script>
+<script src="chung.js?v=178"></script>
+<script src="config.js?v=178"></script>
+<script src="api.js?v=178"></script>
 <script src="db.js?v=55"></script>
-<script src="thoitiet.js?v=176"></script>
-<script src="sinhtrac.js?v=176"></script>
-<script src="dieukhoan.js?v=176"></script>
-<script src="kythuat.js?v=176"></script>
-<script src="app.js?v=176"></script>
-<script src="sinhhoc.js?v=176"></script>
-<script src="caiapp.js?v=176"></script>
+<script src="thoitiet.js?v=178"></script>
+<script src="sinhtrac.js?v=178"></script>
+<script src="dieukhoan.js?v=178"></script>
+<script src="kythuat.js?v=178"></script>
+<script src="app.js?v=178"></script>
+<script src="sinhhoc.js?v=178"></script>
+<script src="caiapp.js?v=178"></script>
+<script src="baotin.js?v=178"></script>
 </body>
 </html>

@@ -1,9 +1,9 @@
 // Lưu sẵn giao diện để mở app ngay từ máy, không chờ mạng. Dữ liệu gửi đi không qua đây.
 // v134: tệp trong TEP luôn lấy bản lưu trên máy. Bản mới được tải ngầm đủ bộ, đúng mã từng tệp rồi mới thay; thiếu hay sai một tệp thì giữ nguyên bản đang dùng, lần sau thử lại.
 // Đổi bất kỳ tệp nào cũng phải dựng lại sw.js (đổi BAN và MA), nếu không máy đã cài sẽ không nhận bản mới.
-var BAN = 'qlvh-v177';
-var MA = {'./':'4e0aa37d','index.html':'4e0aa37d','styles.css':'62e7d439','bieutuong.css':'7b491b69','chung.js':'14e107b7','kythuat.js':'bf144831','app.js':'5b1f2536','dieukhoan.js':'fcd2f510','db.js':'127b67fe','config.js':'21791210','api.js':'a5382b47','manifest.json':'8c552d7b','logo-qlvh.png':'ee6e0c89','logo-qlvh-192.png':'1b1e2b79','logo-qlvh-180.png':'f4ca3eb9','logo-qlvh-maskable.png':'25107740','icon.svg':'82995eee','caiapp.js':'a2d59c85','vendor/jsQR.js':'bc40c8a1','vendor/qrcode.js':'f4fe3f3f','cudan.html':'f69b8fae','cudan.js':'b8f9645b','dangky.html':'0853e627','dangky.js':'db3169c9','thoitiet.js':'734ba06f','sinhhoc.js':'a8056391','sinhtrac.js':'3efcb771','quanly.html':'e338aa4b','quanly.js':'91c99fd2','quanly.css':'58948156'};   // 8 ký tự đầu SHA-256 của từng tệp, bước dựng bản tự điền
-var TEP = ['./', 'index.html', 'styles.css', 'bieutuong.css', 'chung.js', 'kythuat.js', 'app.js', 'dieukhoan.js', 'db.js', 'config.js', 'api.js', 'manifest.json', 'logo-qlvh.png', 'logo-qlvh-192.png', 'logo-qlvh-180.png', 'logo-qlvh-maskable.png', 'icon.svg', 'caiapp.js', 'vendor/jsQR.js', 'vendor/qrcode.js', 'cudan.html', 'cudan.js', 'dangky.html', 'dangky.js', 'thoitiet.js', 'sinhhoc.js', 'sinhtrac.js', 'quanly.html', 'quanly.js', 'quanly.css'];
+var BAN = 'qlvh-v178';
+var MA = {'./':'381d424a','index.html':'381d424a','styles.css':'fda7ef88','bieutuong.css':'7b491b69','chung.js':'14e107b7','kythuat.js':'bf144831','app.js':'684149ff','dieukhoan.js':'fcd2f510','db.js':'127b67fe','config.js':'21791210','api.js':'192c9d0e','manifest.json':'8c552d7b','logo-qlvh.png':'ee6e0c89','logo-qlvh-192.png':'1b1e2b79','logo-qlvh-180.png':'f4ca3eb9','logo-qlvh-maskable.png':'25107740','icon.svg':'82995eee','caiapp.js':'a2d59c85','baotin.js':'50750b8a','vendor/jsQR.js':'bc40c8a1','vendor/qrcode.js':'f4fe3f3f','cudan.html':'ff34dc5b','cudan.js':'b8f9645b','dangky.html':'369a20f3','dangky.js':'db3169c9','thoitiet.js':'734ba06f','sinhhoc.js':'a8056391','sinhtrac.js':'3efcb771','quanly.html':'403a2834','quanly.js':'91c99fd2','quanly.css':'58948156'};   // 8 ký tự đầu SHA-256 của từng tệp, bước dựng bản tự điền
+var TEP = ['./', 'index.html', 'styles.css', 'bieutuong.css', 'chung.js', 'kythuat.js', 'app.js', 'dieukhoan.js', 'db.js', 'config.js', 'api.js', 'manifest.json', 'logo-qlvh.png', 'logo-qlvh-192.png', 'logo-qlvh-180.png', 'logo-qlvh-maskable.png', 'icon.svg', 'caiapp.js', 'baotin.js', 'vendor/jsQR.js', 'vendor/qrcode.js', 'cudan.html', 'cudan.js', 'dangky.html', 'dangky.js', 'thoitiet.js', 'sinhhoc.js', 'sinhtrac.js', 'quanly.html', 'quanly.js', 'quanly.css'];
 function tai(t) {
   return fetch(t, { cache: 'no-cache' }).then(function (r) {
     if (!r.ok) throw new Error('Không tải được ' + t);
@@ -24,6 +24,21 @@ self.addEventListener('install', function (e) {
 });
 self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (ks) { return Promise.all(ks.filter(function (k) { return k !== BAN; }).map(function (k) { return caches.delete(k); })); }).then(function () { return self.clients.claim(); }));
+});
+/* v178: tin hiện cả khi app đang tắt. Máy chủ gửi { t: tiêu đề, b: nội dung, o: { ma, loai, lk, duAn } }. Nhận được là phải hiện, iPhone ngừng gửi nếu tin không hiện */
+self.addEventListener('push', function (e) {
+  var d = {}; try { d = e.data.json(); } catch (x) {}
+  var o = d.o || {};
+  e.waitUntil(self.registration.showNotification(d.t || 'QLVH có việc mới', { body: d.b || 'Mở app để xem', icon: 'logo-qlvh-192.png', tag: o.ma || 'qlvh', lang: 'vi', data: o }));
+});
+self.addEventListener('notificationclick', function (e) {
+  e.notification.close(); var o = e.notification.data || {};
+  e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(function (ds) {
+    var goc = new URL('./', self.location.href).pathname, w = ds.filter(function (c) { var p = new URL(c.url).pathname; return p === goc || p === goc + 'index.html'; })[0];
+    if (!w) return self.clients.openWindow('./' + (o.ma ? '?tin=' + encodeURIComponent(JSON.stringify(o)) : ''));
+    if (o.ma) w.postMessage({ moTin: o });
+    return w.focus();
+  }));
 });
 self.addEventListener('fetch', function (e) {
   var u = new URL(e.request.url);
