@@ -480,10 +480,14 @@ header.dau a[title="Đổi dự án"] svg{width:30px;height:30px}
 .pk-bang td:nth-child(n+5){white-space:nowrap}.pk-bang.tien-dai td:nth-child(n+6),.pk-bang.tien-dai .pk-tong td{font-size:9.5px;letter-spacing:-.2px}
 @media screen and (max-width:600px){.pk-bang.tien-lon td:nth-child(n+6),.pk-bang.tien-lon .pk-tong td{font-size:8.5px}}
 .pk-bang th{background:#eef2f7;font-weight:700;font-size:10px}
+.pk-bang td:nth-child(2){overflow-wrap:anywhere}
 .pk-bang td:nth-child(3){text-align:left;padding-left:5px}.pk-bang td:nth-child(n+5){text-align:right}
 .pk-bang .c-stt{width:7%}.pk-bang .c-ma{width:12%}.pk-bang .c-ten{width:35%}.pk-bang .c-dvt{width:10%}.pk-bang .c-sl{width:6%}.pk-bang .c-gia{width:14%}.pk-bang .c-tien{width:16%}
 .pk-bang.ko-tien .c-stt{width:10%}.pk-bang.ko-tien .c-ma{width:22%}.pk-bang.ko-tien .c-ten{width:40%}.pk-bang.ko-tien .c-dvt{width:14%}.pk-bang.ko-tien .c-sl{width:14%}
 .pk-bang .pk-tong td{font-weight:800;text-align:right;background:#f7f9fb}
+.pk-kk th:nth-child(1),.pk-cc th:nth-child(1){width:7%}.pk-kk th:nth-child(2){width:15%}.pk-kk th:nth-child(4){width:9%}.pk-kk th:nth-child(n+5){width:10%}.pk-kk th:nth-child(8){width:15%}.pk-kk.ko-gt th:nth-child(n+5){width:12%}
+.pk-cc th:nth-child(2){width:18%}.pk-cc th:nth-child(4){width:14%}.pk-cc th:nth-child(5){width:18%}.pk-cc th:nth-child(6){width:13%}.pk-cc td:nth-child(n+5){text-align:center;white-space:normal}
+.pk-bang tr.pk-lech td{background:#fff4e5;font-weight:700}
 .pk-gc{margin:10px 0}
 .pk-duyet{border:1px solid;border-left-width:5px;border-radius:8px;padding:8px 12px;margin:10px 0;break-inside:avoid}
 .pk-duyet.la{border-color:var(--la);background:var(--la2)}.pk-duyet.do{border-color:var(--do);background:var(--do2)}.pk-duyet.cam{border-color:var(--cam);background:var(--cam2)}
@@ -495,7 +499,7 @@ label.chon-o{display:flex;align-items:center;gap:8px;margin:10px 0 4px}label.cho
   .in-phieu:has(.phieu-kho){padding:0!important}
   .pk-bang{width:calc(100% - 2px);margin-left:1px}.pk-bang:not(.ko-tien) .c-stt{width:6%}.pk-bang:not(.ko-tien) .c-ma{width:15%}.pk-bang:not(.ko-tien) .c-ten{width:36%}.pk-bang:not(.ko-tien) .c-dvt{width:9%}.pk-bang:not(.ko-tien) .c-gia{width:13%}.pk-bang:not(.ko-tien) .c-tien{width:15%}
   .pk-bang thead{display:table-header-group}.pk-bang tr{break-inside:avoid}.pk-ky{gap:10mm;margin-top:10mm}.pk-ky i{min-height:24mm;font-size:10.5pt}.pk-ky span{font-size:11pt}
-  .phieu-kho .nhan,.pk-duyet,.pk-bang th,.pk-bang .pk-tong td{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .phieu-kho .nhan,.pk-duyet,.pk-bang th,.pk-bang .pk-tong td,.pk-bang .pk-lech td{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 /* v138: màn của Kỹ sư trưởng (kythuat.js) */
 .kt-nhom{padding:0}.kt-dau{display:flex;align-items:center;gap:10px;padding:8px 12px;list-style:none;min-height:48px}summary.kt-dau{cursor:pointer}.kt-dau::-webkit-details-marker{display:none}.kt-dau .ti-icon{width:32px;height:32px;flex:none}
