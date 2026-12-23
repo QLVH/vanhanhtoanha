@@ -1,6 +1,6 @@
-// Địa chỉ máy chủ Supabase (Singapore).
+// Địa chỉ máy chủ: Cloudflare Worker qlvh-api, chuyển tiếp tới Supabase (Singapore). Đường lui: https://suxvmrhkansjcfdxstna.supabase.co/functions/v1/api?forceFunctionRegion=ap-southeast-1
 window.QLVH_CONFIG = {
-  API_URL: 'https://suxvmrhkansjcfdxstna.supabase.co/functions/v1/api?forceFunctionRegion=ap-southeast-1',
+  API_URL: 'https://api.qlvhtn.com',
   TEN_APP: 'QLVH Tòa nhà',
   GOC_QR: 'https://qlvhtn.com/',   // v110: gốc link in trong tem QR, phải kết thúc bằng dấu /. Không đổi khi chuyển app sang nơi khác
   HOTLINE: '0988938968',   // số hiện ở nút "Quên thông tin đăng nhập?"
