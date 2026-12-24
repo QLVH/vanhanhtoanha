@@ -256,11 +256,11 @@ header.dau h1{min-width:0}
 .ca:not(.the){display:inline-block;min-width:26px;padding:1px 6px;border-radius:6px;font-size:14px;font-weight:800;text-align:center;color:#1d252c}
 /* v172 (Anh Đức): cho dịu mắt, chỉ ngày nghỉ và lễ có màu vàng; ca làm không màu, ca có đêm xám rất nhạt */
 .ca:not(.the){box-shadow:inset 0 0 0 1px #d5dbe3}
-.ca-S,.ca-C,.ca-HC,.ca-SpC{background:#fff}.ca-D,.ca-CpD,.ca-DpS,.ca-SpD{background:#f1f3f7}.ca-OFF,.ca-P,.ca-Ph2,.ca-L,.ca-NB{background:#ffeb99}
+.ca-S,.ca-C,.ca-HC,.ca-SpC{background:#fff}.ca-D,.ca-CpD,.ca-DpS,.ca-SpD{background:#f1f3f7}.ca-OFF,.ca-P,.ca-Ph2,.ca-L,.ca-NB,.ca-KL,.ca-OM,.ca-TS,.ca-VR{background:#ffeb99}
 .chip-ca{display:flex;align-items:center;gap:8px;margin-bottom:8px}
 .tel{display:inline-block;padding:6px 10px;border-radius:10px;background:#e8f1ff;color:#0b4ea2;font-weight:700;text-decoration:none;white-space:nowrap}
 .ns-ca{padding:8px 12px}.ns-nho{margin:10px 2px 6px;font-size:14px}
-.ca-nhom{border-radius:12px;padding:8px 10px;margin:8px 0;border:1px solid var(--vien);background:#fff}.ca-nhom.ca-D{background:#fafbfc}.ca-nhom:is(.ca-OFF,.ca-P,.ca-Ph2,.ca-L,.ca-NB){background:#fffbea}
+.ca-nhom{border-radius:12px;padding:8px 10px;margin:8px 0;border:1px solid var(--vien);background:#fff}.ca-nhom.ca-D{background:#fafbfc}.ca-nhom:is(.ca-OFF,.ca-P,.ca-Ph2,.ca-L,.ca-NB,.ca-KL,.ca-OM,.ca-TS,.ca-VR){background:#fffbea}
 .ca-nhom-dau{margin-bottom:4px}.ca-nguoi{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:5px 2px;border-top:1px solid #0000000f}.ca-nguoi.toi{font-weight:700}
 .lt-thang{display:flex;align-items:center;justify-content:space-between;margin:8px 0}.lt-thang button{font-size:22px;padding:2px 16px}
 .lt-cuon{overflow-x:auto;border:1px solid var(--vien);border-radius:10px;background:#fff}
@@ -589,3 +589,9 @@ span.buoc{display:flex;align-items:center;justify-content:center;flex:none;width
 /* v198: việc khác trên thẻ phí, hộp thu nhiều tháng */
 .viec-phi{margin-top:8px}.viec-phi summary{padding:8px 0;cursor:pointer}.viec-phi button{margin-top:6px}.hop-nhieu{max-height:92vh;overflow:auto}.tn-ds{max-height:26vh;overflow:auto;margin:8px 0}
 .hop-thoai .ba{grid-template-columns:1fr 1fr 1fr;gap:6px}.hop-thoai .ba .nut{min-width:0;padding:6px 3px;font-size:15px;line-height:1.2;white-space:normal}.chu-to .hai.nut-thu{grid-template-columns:1fr}
+/* v199: phép năm, tăng ca, sổ An ninh */
+.pn-dong{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--vien)}.pn-dong:first-child{border-top:0}.pn-dong .gian{flex:1;min-width:0;overflow-wrap:anywhere}.pn-dong input{width:74px;flex:none;text-align:center;padding:8px 4px}
+.sk-the{overflow-wrap:anywhere}.sk-the .hang{align-items:flex-start}.sk-the.huy{opacity:.6}.sk-nut{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.sk-nut button{flex:1 1 40%;min-height:44px}
+.vg-nguoi{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--vien)}.vg-nguoi .gian{flex:1;min-width:0;overflow-wrap:anywhere}.vg-nguoi select{width:52%;flex:none}#dongGac b b,#dongGac .nho b{font-size:inherit}.vg-ds{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chu-to .vg-nguoi{flex-direction:column;align-items:stretch;gap:4px}.chu-to .vg-nguoi select{width:100%}
+.hop-thoai.ghi-chu select{width:100%;box-sizing:border-box;font-size:17px}.nut.kem{display:flex;align-items:center;justify-content:center;gap:6px}
