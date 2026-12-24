@@ -586,3 +586,6 @@ span.buoc{display:flex;align-items:center;justify-content:center;flex:none;width
 .tt-vong{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}.tt-kg{margin-top:10px;padding-top:10px;border-top:1px solid var(--vien)}.tt-kg-dong{margin-top:6px;gap:6px}.tt-kg-dong .o-gio24{width:84px;flex:none;text-align:center;margin:0}
 .vs-cham{margin-top:8px;line-height:1.6}
 .chu-to .kt-ba{grid-template-columns:1fr 1fr}.chu-to .kt-ba input:nth-child(3){grid-column:1/-1}.tt-kg-dong>.gian{white-space:nowrap}.chu-to .tt-kg-dong .o-gio24{width:74px;padding-left:4px;padding-right:4px}
+/* v198: việc khác trên thẻ phí, hộp thu nhiều tháng */
+.viec-phi{margin-top:8px}.viec-phi summary{padding:8px 0;cursor:pointer}.viec-phi button{margin-top:6px}.hop-nhieu{max-height:92vh;overflow:auto}.tn-ds{max-height:26vh;overflow:auto;margin:8px 0}
+.hop-thoai .ba{grid-template-columns:1fr 1fr 1fr;gap:6px}.hop-thoai .ba .nut{min-width:0;padding:6px 3px;font-size:15px;line-height:1.2;white-space:normal}.chu-to .hai.nut-thu{grid-template-columns:1fr}
