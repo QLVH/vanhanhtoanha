@@ -583,3 +583,6 @@ span.buoc{display:flex;align-items:center;justify-content:center;flex:none;width
 .nut-xl{flex-wrap:wrap;gap:6px;margin-top:8px}.nut-xl .nut-nho{margin:0;padding:5px 8px}.hai.nut-thu{grid-template-columns:2fr 3fr}.nut-thu button{white-space:nowrap;padding:10px 6px}
 #ttHT{display:grid;grid-template-columns:auto auto auto;gap:6px}#ttHT button{min-width:0;padding:10px 4px;font-size:14px}
 .o-anh.anh-hong{gap:4px;color:#b42318;cursor:pointer;font-size:14px;line-height:1.25}
+.tt-vong{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}.tt-kg{margin-top:10px;padding-top:10px;border-top:1px solid var(--vien)}.tt-kg-dong{margin-top:6px;gap:6px}.tt-kg-dong .o-gio24{width:84px;flex:none;text-align:center;margin:0}
+.vs-cham{margin-top:8px;line-height:1.6}
+.chu-to .kt-ba{grid-template-columns:1fr 1fr}.chu-to .kt-ba input:nth-child(3){grid-column:1/-1}.tt-kg-dong>.gian{white-space:nowrap}.chu-to .tt-kg-dong .o-gio24{width:74px;padding-left:4px;padding-right:4px}
