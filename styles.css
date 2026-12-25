@@ -634,3 +634,6 @@ label.kb-dy.kb-dy{display:flex;font-weight:400;align-items:flex-start;gap:10px;m
 .kb-pc .kb-day{display:flex;align-items:center;justify-content:flex-end;gap:20px;background:#fff}.kb-pc .kb-day>button{width:320px;margin:0;flex:none}.kb-pc .kb-day label.kb-dy.kb-dy,.kb-pc .kb-day .kb-loi{margin:0}}
 @media(min-width:1000px) and (max-width:1399px){.kb-luoi{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .chu-to .kb-dong:has(.kb-gio) .kb-ten{flex-basis:100%}
+/* v208: ô nhập mã khi xóa */
+.hop-ma-xoa ul{margin:0 0 12px;padding-left:20px;font-size:16px;line-height:1.5}.hop-ma-xoa p{margin:0 0 8px;font-size:15px}.hop-ma-xoa #mxLoi{color:#b91c1c;font-weight:600}.hop-ma-xoa #mxLoi:empty{display:none}
+.hop-thoai.hop-ma-xoa input{font-size:26px;letter-spacing:4px;text-align:center;min-height:56px}.hop-thoai.hop-ma-xoa #mxDP{border:0;background:none;color:var(--xanh);font-size:15px;font-weight:600;min-height:44px;width:100%;margin-top:4px}
