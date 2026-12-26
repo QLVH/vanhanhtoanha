@@ -117,7 +117,7 @@ main{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 /* đếm ngược ngày việc định kỳ */
 .dem{display:inline-block;margin-top:6px;padding:3px 10px;border-radius:99px;font-size:15px;font-weight:700}
 .dem-xanh{background:#e3f4e8;color:#1b7a3a}
-.dem-cam{background:#fff0e3;color:#c4510b}
+.dem-cam{background:#fff0e3;color:#a8440a}
 .dem-do{background:#fde4e4;color:#c62828}
 
 /* Quên thông tin đăng nhập */
@@ -637,3 +637,5 @@ label.kb-dy.kb-dy{display:flex;font-weight:400;align-items:flex-start;gap:10px;m
 /* v208: ô nhập mã khi xóa */
 .hop-ma-xoa ul{margin:0 0 12px;padding-left:20px;font-size:16px;line-height:1.5}.hop-ma-xoa p{margin:0 0 8px;font-size:15px}.hop-ma-xoa #mxLoi{color:#b91c1c;font-weight:600}.hop-ma-xoa #mxLoi:empty{display:none}
 .hop-thoai.hop-ma-xoa input{font-size:26px;letter-spacing:4px;text-align:center;min-height:56px}.hop-thoai.hop-ma-xoa #mxDP{border:0;background:none;color:var(--xanh);font-size:15px;font-weight:600;min-height:44px;width:100%;margin-top:4px}
+/* v209: ô nào chữ dài (Năng lượng) thì rộng hơn một chút, không bị cắt chữ ở máy 360 px */
+html:not(.chu-to) body:not(.chu-to) .tabs{grid-auto-columns:minmax(max-content,1fr)}
